@@ -1,0 +1,25 @@
+{
+  "name": "slides",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "marp --input-dir . --output dist/ --allow-local-files",
+    "serve": "marp --input-dir . --server --allow-local-files",
+    "build:pdf": "marp --input-dir . --output dist/ --allow-local-files --pdf"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ismailsunni/slides.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ismailsunni/slides/issues"
+  },
+  "homepage": "https://github.com/ismailsunni/slides#readme",
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.3.1"
+  }
+}
