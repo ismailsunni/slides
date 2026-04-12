@@ -14,6 +14,8 @@ style: |
 
 ## Enjoying One Piece through Numbers & Stats
 
+![w:500](onepieceofdata-header.png)
+
 onepieceofdata.com
 
 ---
