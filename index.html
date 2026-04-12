@@ -3,12 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Slides</title>
+  <title>Slides &mdash; Ismail Sunni</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 3rem 1.5rem;
+    }
+    main { max-width: 640px; width: 100%; }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 2rem;
+      color: #111;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1rem;
+      transition: box-shadow 0.15s, border-color 0.15s;
+    }
+    .card:hover {
+      border-color: #bbb;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .card a {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #111;
+      margin-bottom: 0.35rem;
+    }
+    .card-meta {
+      font-size: 0.85rem;
+      color: #777;
+    }
+  </style>
 </head>
 <body>
-  <h1>Slides &amp; Presentations</h1>
-  <ul>
-    <li><a href="going-ohara-3/">Going Ohara III — Enjoying One Piece with onepieceofdata</a></li>
-  </ul>
+  <main>
+    <h1>Slides &amp; Presentations</h1>
+    <div class="card">
+      <a href="going-ohara-3/">
+        <div class="card-title">Going Ohara III</div>
+        <div class="card-meta">Enjoying One Piece through Numbers &amp; Stats &mdash; onepieceofdata.com</div>
+      </a>
+    </div>
+  </main>
 </body>
 </html>
