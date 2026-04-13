@@ -89,7 +89,7 @@
 ### Q9 — Scale
 **"Menurutmu, berapa persen data karakter One Piece yang LENGKAP (ada usia, asal, bounty)?"**
 - Format: Scale 1–100%
-- Jawaban: sangat rendah (bisa jadi segue ke Insight #20 Completeness Gap)
+- Jawaban: sangat rendah (bisa jadi segue ke /analytics/data-quality)
 - Fungsi: membuka percakapan tentang tantangan data scraping manga
 
 ### Q10 — Open Answer

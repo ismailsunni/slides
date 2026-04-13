@@ -65,21 +65,11 @@ Scan QR code / buka link Mentimeter
 
 <!-- _class: chart-slide -->
 
-# One-Arc Wonders
+# One-Arc / One-Saga Wonders
 
-**49.3%** karakter hanya muncul di **1 arc** — 714 dari 1.449 hanya numpang lewat
+**49.3%** karakter hanya muncul di **1 arc** — 714 dari 1.449 hanya numpang lewat. Toggle ke Sagas untuk lihat angka yang lebih tinggi lagi.
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/arc-count-distribution" width="100%" height="420" loading="lazy"></iframe>
-
----
-
-<!-- _class: chart-slide -->
-
-# One-Saga Wonders
-
-Kalau dihitung per saga, angkanya lebih tinggi lagi
-
-<iframe src="https://onepieceofdata.com/#/embed/insights/saga-count-distribution" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/wonders-distribution" width="100%" height="420" loading="lazy"></iframe>
 
 ---
 
@@ -141,6 +131,26 @@ Luffy naik **100x** (30M -> 3B) — tapi beberapa karakter lebih ekstrem!
 
 <!-- _class: chart-slide -->
 
+# Top 10 Bounty Tertinggi
+
+Yonko-tier dominan — tapi siapa dari region mana? (cek Y-axis)
+
+<iframe src="https://onepieceofdata.com/#/embed/insights/top-bounties" width="100%" height="420" loading="lazy"></iframe>
+
+---
+
+<!-- _class: chart-slide -->
+
+# Distribusi Bounty per Power Tier
+
+Berapa banyak Yonko vs Supernova vs recehan? Toggle alive/dead juga.
+
+<iframe src="https://onepieceofdata.com/#/embed/insights/bounty-distribution" width="100%" height="420" loading="lazy"></iframe>
+
+---
+
+<!-- _class: chart-slide -->
+
 # Region Terkuat Berdasarkan Bounty
 
 Dari mana asal bajak laut paling berbahaya?
@@ -157,26 +167,6 @@ Dari mana asal bajak laut paling berbahaya?
 
 <!-- _class: chart-slide -->
 
-# Arc Semakin Panjang
-
-Marineford *terasa* epic tapi chapter-nya cuma ~20. Wano? **149 chapter.**
-
-<iframe src="https://onepieceofdata.com/#/embed/insights/arc-length-trend" width="100%" height="420" loading="lazy"></iframe>
-
----
-
-<!-- _class: chart-slide -->
-
-# Total Halaman per Arc
-
-Belum tentu arc terpanjang punya halaman terbanyak
-
-<iframe src="https://onepieceofdata.com/#/embed/insights/pages-per-arc" width="100%" height="420" loading="lazy"></iframe>
-
----
-
-<!-- _class: chart-slide -->
-
 # Saga Pacing: Gimana Oda Menyusun Cerita
 
 East Blue saga padat tapi singkat. Wano saga paling gemuk.
@@ -185,13 +175,13 @@ East Blue saga padat tapi singkat. Wano saga paling gemuk.
 
 ---
 
-<!-- _class: chart-slide -->
-
 # Oda Makin Sering Break
 
-Awal: 40+ chapter/tahun. Sekarang: ~30. Diskusi: kesehatan vs ekspektasi
+Awal: 40+ chapter/tahun. Sekarang: ~30. Hijau = chapter terbit, merah = minggu break.
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/yearly-releases" width="100%" height="420" loading="lazy"></iframe>
+**Demo live:** onepieceofdata.com/#/analytics/story#publication-rate-by-year
+
+Diskusi: kesehatan vs ekspektasi fans
 
 ---
 
@@ -208,16 +198,6 @@ Awal: 40+ chapter/tahun. Sekarang: ~30. Diskusi: kesehatan vs ekspektasi
 Oda mengikuti distribusi Jepang, tapi ada tipe unik: F, S, X, XF!
 
 <iframe src="https://onepieceofdata.com/#/embed/insights/blood-type-comparison" width="100%" height="420" loading="lazy"></iframe>
-
----
-
-<!-- _class: chart-slide -->
-
-# Ulang Tahun Karakter: Ada Pola?
-
-Oda suka wordplay (goroawase) — Luffy: 5 Mei (Go = Gomu)
-
-<iframe src="https://onepieceofdata.com/#/embed/insights/birthday-distribution" width="100%" height="420" loading="lazy"></iframe>
 
 ---
 
@@ -305,13 +285,11 @@ Ada karakter yang lebih sering di cover daripada di cerita utama!
 
 ---
 
-<!-- _class: chart-slide -->
-
 # The Completeness Gap
 
 Nama: 100%. Bounty: ~30%. Umur: ~25%. Kebanyakan karakter = misteri.
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/data-completeness" width="100%" height="420" loading="lazy"></iframe>
+**Demo live:** onepieceofdata.com/#/analytics/data-quality
 
 ---
 
@@ -325,6 +303,16 @@ Di luar Straw Hats, siapa supporting cast MVP?
 
 ---
 
+<!-- _class: chart-slide -->
+
+# Top Characters per Arc
+
+Zoom in: per arc, siapa yang paling sering muncul? (toggle Count / %)
+
+<iframe src="https://onepieceofdata.com/#/embed/insights/top-characters-per-arc" width="100%" height="420" loading="lazy"></iframe>
+
+---
+
 # Recap: Key Numbers
 
 | Fakta | Angka |
@@ -334,7 +322,7 @@ Di luar Straw Hats, siapa supporting cast MVP?
 | Arc terpanjang | 149 ch (Wano) |
 | Bounty jump Luffy | 100x |
 | Luffy appearances | 1.001 ch |
-| Total insight charts | 26 |
+| Total insight charts | 22 |
 
 ---
 
@@ -344,7 +332,7 @@ onepieceofdata.com
 
 - Characters, Arcs, Sagas, Chapters, Volumes
 - 13 analytics pages
-- 26 insight charts (bisa embed & share)
+- 22 insight charts (bisa embed & share)
 - Affiliation network graph
 - AI Chat (tanya apa saja tentang One Piece)
 
