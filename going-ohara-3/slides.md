@@ -178,20 +178,15 @@ Bukti "Oda never forgets" — siapa yang hilang paling lama?
 
 ---
 
+<!-- _class: chart-slide -->
+
 # Buggy: The Survivor
 
-Karakter yang **secara teknis lemah** tapi nggak bisa dimatiin Oda:
+Karakter yang **secara teknis lemah** tapi nggak bisa dimatiin Oda. Satu-satunya yang masuk preset **Yonko** *dan* **Shichibukai**.
 
-- **Chapter 9** — Buggy the Clown, East Blue rookie
-- **Impel Down** — kabur bareng Luffy
-- **Marineford** — selamat dari perang
-- **Shichibukai** — diangkat World Government
-- **Yonko** — co-leader Cross Guild bareng Mihawk & Crocodile
+<iframe src="https://onepieceofdata.com/#/analytics/character-timeline?preset=yonko" width="100%" height="380" loading="lazy"></iframe>
 
-**Demo live:** onepieceofdata.com/#/analytics/character-timeline
-
-> Pilih preset **Yonko** atau **Shichibukai** — Buggy ada di KEDUANYA.
-> Satu-satunya karakter dengan distinction itu.
+> Chapter 9 (East Blue) → Impel Down → Marineford → Shichibukai → Yonko (Cross Guild)
 
 ---
 
@@ -319,20 +314,13 @@ Ada karakter yang lebih sering di cover daripada di cerita utama!
 
 ---
 
-# Siapa SHP Ke-12?
+<!-- _class: chart-slide -->
 
-Fans debat: Vivi? Yamato? Atau Law?
+# Siapa SHP Ke-12? Vivi, Yamato, atau Law?
 
-| Kandidat | Saga muncul | Status |
-|---|---|---|
-| **Nefertari Vivi** | 1 (Arabasta) | Honorary, balik ke Arabasta |
-| **Yamato** | 1 (Wano) | Tetap di Wano |
-| **Trafalgar Law** | 4+ (Sabaody → Wano) | Aliansi panjang |
+Fans debat. Data jelas: **Law itu navigator-tier loyalty** — 4+ saga aliansi vs 1 saga buat Vivi & Yamato.
 
-**Demo live:** onepieceofdata.com/#/analytics/character-timeline
-
-> Pilih Law, Vivi, Yamato — bandingkan timeline appearance mereka.
-> Data jelas: Law itu navigator-tier loyalty.
+<iframe src="https://onepieceofdata.com/#/analytics/character-timeline?chars=Trafalgar_D._Water_Law,Nefertari_Vivi,Yamato" width="100%" height="380" loading="lazy"></iframe>
 
 ---
 
