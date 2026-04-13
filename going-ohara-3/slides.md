@@ -78,13 +78,13 @@ Scan QR code / buka link Mentimeter
 
 ---
 
+<!-- _class: chart-slide -->
+
 # Publication Rate: Dulu vs Sekarang
 
-Awal karir: hampir tidak pernah break. Sekarang? Setiap bulan ada break.
+Awal karir: hampir tidak pernah break. Sekarang? Setiap bulan ada break. Hijau = chapter terbit, merah = minggu break.
 
-**Demo live:** onepieceofdata.com/#/analytics/story#publication-rate-by-year
-
-> Hijau = chapter terbit, merah = minggu break. Lihat sendiri tahun mana mulai banyak merahnya.
+<iframe src="https://onepieceofdata.com/#/embed/insights/publication-rate-by-year" width="100%" height="420" loading="lazy"></iframe>
 
 *Diskusi: kesehatan, ekspektasi fans, ending yang makin dekat.*
 
@@ -142,17 +142,13 @@ Nggak ada yang tahu. Tapi data bisa estimasi.
 
 ---
 
+<!-- _class: chart-slide -->
+
 # Tapi Oda Tetap Peduli
 
-49% karakter cuma muncul sekali — *tapi* mereka tetap dapat:
+49% karakter cuma muncul sekali — *tapi* mereka tetap dapat nama lengkap, tanggal lahir (goroawase), golongan darah, asal daerah, bahkan bounty resmi.
 
-- Nama lengkap
-- Tanggal lahir (goroawase)
-- Golongan darah
-- Tinggi badan, asal daerah
-- Banyak juga dengan bounty resmi
-
-**Demo live:** onepieceofdata.com/#/analytics/data-quality
+<iframe src="https://onepieceofdata.com/#/embed/insights/completeness" width="100%" height="420" loading="lazy"></iframe>
 
 > Bahkan karakter "lewat" punya backstory. Itu kenapa dunia One Piece terasa hidup.
 
