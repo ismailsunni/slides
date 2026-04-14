@@ -5,7 +5,7 @@ paginate: true
 html: true
 title: Going Ohara III — Enjoying One Piece with onepieceofdata
 style: |
-  iframe { border: 1px solid #e5e7eb; border-radius: 8px; }
+  iframe { border: 1px solid #e5e7eb; border-radius: 8px; max-height: 480px; overflow: hidden; }
   section.chart-slide h1 { font-size: 1.3em; margin-bottom: 0.2em; }
   section.chart-slide p { font-size: 0.7em; margin-top: 0; color: #666; }
   section.stats-wall h1 { font-size: 1.4em; }
@@ -15,64 +15,57 @@ style: |
 
 # Going Ohara III
 
-## Enjoying One Piece through Numbers & Stats
-
 ![w:500](onepieceofdata-header.png)
 
-onepieceofdata.com
+## Menikmati One Piece dengan Angka
+
+### Warung Sastra - 16 April 2026
+
+Ismail Sunni
 
 ---
 
-# Join the Quiz!
+# Link Berguna
 
-Scan QR code / buka link Mentimeter
+- [ismailsunni.id/slides/going-ohara-3](https://ismailsunni.id/slides/going-ohara-3)
+- [onepieceofdata.com](onepieceofdata.com)
 
-*Sambil join: perkenalan singkat*
-- Siapa saya
-- Apa itu onepieceofdata
-- Data dari mana
+![w:300](images/qr-slides.png) ![w:300](images/qr-onepieceofdata.png)
 
 ---
 
-# Mentimeter Quiz
+# Apa itu One Piece of Data?
 
-7 pertanyaan, reveal satu-satu
+> Sebuah cara lain menikmati One Piece lewat angka dan statistika
 
-| # | Pertanyaan | Format | Jawaban |
-|---|-----------|--------|---------|
-| Q1 | Total karakter One Piece? | Number Estimate | 1.449 |
-| Q2 | % karakter one-arc wonder? | Number Estimate | 49.3% |
-| Q3 | Arc terpanjang berapa chapter? | Number Estimate | 149 (Wano) |
-| Q4 | Bounty Luffy naik berapa kali lipat? | Number Estimate | 100x |
-| Q5 | Golongan darah terbanyak di One Piece? | Multiple Choice | F |
-| Q6 | Luffy muncul di berapa chapter? | Number Estimate | 1.001 |
-| Q7 | _(TBD — akan diupdate setelah deck final)_ | — | — |
-
-> Mentimeter akan dirombak setelah deck final.
 
 ---
 
-<!-- _class: lead -->
 
-# PART 1: Oda the Machine
+# Dari Mana Datanya?
 
-*25+ tahun, 1.000+ chapter — gimana caranya?*
+![](images/data-source.png)
 
 ---
 
-<!-- _class: stats-wall -->
+# Disclaimer
 
-# Oda dalam Angka
+- Data tidak 100% akurat, tapi sudah cukup berguna
+- Data termutakhirkan
+  - 14 April 2026
+  - Chapter 1179 (**Nerona Imu Descends**)
+  - Volume 114 (**The God Valley Incident**)
 
-> _Placeholder — update angka sebelum presentasi_
+---
 
-| **TBD tahun** | **TBD chapter** | **TBD halaman** |
-|:-:|:-:|:-:|
-| sejak 1997 | sampai sekarang | total cetak |
 
-| **1.449 karakter** | **218 dengan bounty** | **1.001 ch Luffy** |
-|:-:|:-:|:-:|
-| pernah muncul | dikejar World Gov | hampir nggak absen |
+# Seberapa BESAR One Piece?
+
+---
+
+# Sekilas Angka One Piece
+
+![](images/one-piece-numbers.png)
 
 *Satu manga. Satu mangaka. Satu cerita yang belum selesai.*
 
@@ -80,13 +73,11 @@ Scan QR code / buka link Mentimeter
 
 <!-- _class: chart-slide -->
 
-# Publication Rate: Dulu vs Sekarang
+# Laju Publikasi: Dulu vs Sekarang
 
-Awal karir: hampir tidak pernah break. Sekarang? Setiap bulan ada break. Hijau = chapter terbit, merah = minggu break.
+- Mulanya **171** chapter tanpa jeda
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/publication-rate-by-year" width="100%" height="420" loading="lazy"></iframe>
-
-*Diskusi: kesehatan, ekspektasi fans, ending yang makin dekat.*
+<iframe src="https://onepieceofdata.com/#/embed/insights/publication-rate-by-year" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
@@ -96,21 +87,23 @@ Awal karir: hampir tidak pernah break. Sekarang? Setiap bulan ada break. Hijau =
 
 East Blue ringkas. Wano? **149 chapter** — saga terpanjang sejauh ini.
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/saga-pacing" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/saga-pacing" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
-# Jadi… Kapan Tamat?
+# Jadi… Kapan One Piece Tamat?
 
-Nggak ada yang tahu. Tapi data bisa estimasi.
+---
 
-![w:600](release-predictor-screenshot.png)
+# Mungkin Oda Sendiri Tidak Tahu
 
-> _Placeholder screenshot — capture sebelum presentasi_
+---
 
-**Coba sendiri:** onepieceofdata.com/#/analytics/release-predictor
+# [Chapter Release Predictor Tool](https://onepieceofdata.com/#/analytics/release-predictor)
 
-*Tool ini bukan ramalan — ekstrapolasi data publication rate. Tapi seru buat diskusi.*
+
+![](images/release-chapter-prediction.png)
+
 
 ---
 
@@ -124,11 +117,11 @@ Nggak ada yang tahu. Tapi data bisa estimasi.
 
 <!-- _class: chart-slide -->
 
-# Cast Makin Gila
+# Cast Makin Ramai
 
-**Total karakter: 1.449** — Kebanyakan orang tebak 300-500.
+**Total karakter: 1.449**
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/cast-complexity" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/cast-complexity" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
@@ -136,9 +129,9 @@ Nggak ada yang tahu. Tapi data bisa estimasi.
 
 # One-Arc / One-Saga Wonders
 
-**49.3%** karakter hanya muncul di **1 arc** — 714 dari 1.449 hanya numpang lewat. Toggle ke Sagas: angkanya lebih tinggi lagi.
+Lebih dari **62%** karakter hanya muncul di **1 arc/saga** , alias numpang lewat
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/wonders-distribution" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/wonders-distribution" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
@@ -146,11 +139,9 @@ Nggak ada yang tahu. Tapi data bisa estimasi.
 
 # Tapi Oda Tetap Peduli
 
-49% karakter cuma muncul sekali — *tapi* mereka tetap dapat nama lengkap, tanggal lahir (goroawase), golongan darah, asal daerah, bahkan bounty resmi.
+60% karakter cuma muncul 1 arc/sage — *tapi* mereka tetap dapat nama lengkap, tanggal lahir, golongan darah, asal daerah, bahkan bounty resmi.
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/completeness" width="100%" height="420" loading="lazy"></iframe>
-
-> Bahkan karakter "lewat" punya backstory. Itu kenapa dunia One Piece terasa hidup.
+<iframe src="https://onepieceofdata.com/#/embed/insights/completeness" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
@@ -160,7 +151,7 @@ Nggak ada yang tahu. Tapi data bisa estimasi.
 
 Muncul di **1.001** dari ~1.176 chapter (**~85%**)
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/most-loyal" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/most-loyal" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
@@ -170,21 +161,10 @@ Muncul di **1.001** dari ~1.176 chapter (**~85%**)
 
 Bukti "Oda never forgets" — siapa yang hilang paling lama?
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/gap-analysis" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/gap-analysis" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
-<!-- _class: chart-slide -->
-
-# Buggy: The Survivor
-
-Karakter yang **secara teknis lemah** tapi nggak bisa dimatiin Oda. Satu-satunya yang masuk preset **Yonko** *dan* **Shichibukai**.
-
-<iframe src="https://onepieceofdata.com/#/analytics/character-timeline?preset=yonko" width="100%" height="380" loading="lazy"></iframe>
-
-> Chapter 9 (East Blue) → Impel Down → Marineford → Shichibukai → Yonko (Cross Guild)
-
----
 
 <!-- _class: lead -->
 
@@ -196,21 +176,11 @@ Karakter yang **secara teknis lemah** tapi nggak bisa dimatiin Oda. Satu-satunya
 
 <!-- _class: chart-slide -->
 
-# Golongan Darah: One Piece vs Jepang
-
-Oda mengikuti distribusi Jepang, tapi ada tipe unik: F, S, X, XF!
-
-<iframe src="https://onepieceofdata.com/#/embed/insights/blood-type-comparison" width="100%" height="420" loading="lazy"></iframe>
-
----
-
-<!-- _class: chart-slide -->
-
 # Asal Karakter: Peta Dunia One Piece
 
-Grand Line mendominasi, tapi ada region kecil yang surprisingly kuat.
+Grand Line, East Blue, New World mendominasi.
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/origin-regions" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/origin-regions" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
@@ -220,13 +190,13 @@ Grand Line mendominasi, tapi ada region kecil yang surprisingly kuat.
 
 Berapa umur rata-rata karakter? Alive vs Dead vs Unknown?
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/age-distribution" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/age-distribution" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
 <!-- _class: lead -->
 
-# PART 4: Bounty & Power
+# PART 4: Bounty & Kekuatan
 
 *Berapa harga kepala mereka?*
 
@@ -234,31 +204,19 @@ Berapa umur rata-rata karakter? Alive vs Dead vs Unknown?
 
 <!-- _class: chart-slide -->
 
-# Bounty Inflation Itu Nyata
+# Bounty vs Kemunculan
 
-Dulu bounty Arlong 20M terasa besar. Sekarang? Recehan.
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/bounty-vs-appearance" width="100%" height="420" loading="lazy"></iframe>
-
----
-
-<!-- _class: chart-slide -->
-
-# Bounty Jump Paling Ekstrem
-
-Luffy naik **100x** (30M -> 3B) — tapi beberapa karakter lebih ekstrem!
-
-<iframe src="https://onepieceofdata.com/#/embed/insights/bounty-jumps" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/bounty-vs-appearance" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
 <!-- _class: chart-slide -->
 
-# Plot Twist: Luffy Bukan Top 10
+# Luffy Bukan Top 10
 
-Toggle "All" — masukin yang sudah meninggal. Yonko-tier zaman lama dominan.
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/top-bounties" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/top-bounties" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
@@ -268,37 +226,35 @@ Toggle "All" — masukin yang sudah meninggal. Yonko-tier zaman lama dominan.
 
 Bounty ≠ power langsung — tapi proxy yang bagus untuk lihat seberapa banyak karakter di tiap tier.
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/bounty-distribution" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/bounty-distribution" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
 <!-- _class: chart-slide -->
 
-# Plot Twist: East Blue Bukan Paling Lemah
+# East Blue Bukan Paling Lemah
 
-Stereotip: "East Blue itu region pemula." Data bilang lain.
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/region-bounty-tier" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/region-bounty-tier" width="100%" height="520" loading="lazy"></iframe>
+
+---
+
+<!-- _class: chart-slide -->
+
+# Region Bounty Breakdown
+
+<iframe src="https://onepieceofdata.com/#/embed/insights/region-bounty-table" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
 <!-- _class: lead -->
 
-# PART 5: Cover Stories & MVP
+# PART 5: Character Inti
 
 *Siapa yang bener-bener "core cast"?*
 
 ---
 
-<!-- _class: chart-slide -->
-
-# Cover Page Stars
-
-Bukan selalu Straw Hats — beberapa karakter pendukung mengejutkan.
-
-<iframe src="https://onepieceofdata.com/#/embed/insights/cover-stars" width="100%" height="420" loading="lazy"></iframe>
-
----
 
 <!-- _class: chart-slide -->
 
@@ -306,27 +262,16 @@ Bukan selalu Straw Hats — beberapa karakter pendukung mengejutkan.
 
 Ada karakter yang lebih sering di cover daripada di cerita utama!
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/cover-vs-main" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/cover-vs-main" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
-<!-- _class: chart-slide -->
-
-# Siapa SHP Ke-12? Vivi, Yamato, atau Law?
-
-Fans debat. Data jelas: **Law itu navigator-tier loyalty** — 4+ saga aliansi vs 1 saga buat Vivi & Yamato.
-
-<iframe src="https://onepieceofdata.com/#/analytics/character-timeline?chars=Trafalgar_D._Water_Law,Nefertari_Vivi,Yamato" width="100%" height="380" loading="lazy"></iframe>
-
----
 
 <!-- _class: chart-slide -->
 
-# Top Characters per Saga (Non-SHP MVP)
+# Top Characters per Saga
 
-Toggle **"Exclude Straw Hats"** — yang muncul = supporting cast yang bikin saga itu work.
-
-<iframe src="https://onepieceofdata.com/#/embed/insights/top-characters-per-saga" width="100%" height="420" loading="lazy"></iframe>
+<iframe src="https://onepieceofdata.com/#/embed/insights/top-characters-per-saga" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
@@ -336,21 +281,7 @@ Toggle **"Exclude Straw Hats"** — yang muncul = supporting cast yang bikin sag
 
 Zoom in: per arc, siapa yang paling sering muncul? (Quick mention)
 
-<iframe src="https://onepieceofdata.com/#/embed/insights/top-characters-per-arc" width="100%" height="420" loading="lazy"></iframe>
-
----
-
-# Recap: Key Numbers
-
-| Fakta | Angka |
-|-------|-------|
-| Total karakter | 1.449 |
-| One-arc wonders | 49.3% |
-| Arc terpanjang | 149 ch (Wano) |
-| Bounty jump Luffy | 100x |
-| Luffy appearances | 1.001 ch |
-| Buggy | Yonko **dan** Shichibukai (only one) |
-| Total insight charts | 22 |
+<iframe src="https://onepieceofdata.com/#/embed/insights/top-characters-per-arc" width="100%" height="520" loading="lazy"></iframe>
 
 ---
 
@@ -358,19 +289,10 @@ Zoom in: per arc, siapa yang paling sering muncul? (Quick mention)
 
 onepieceofdata.com
 
-- Characters, Arcs, Sagas, Chapters, Volumes
-- 13 analytics pages (termasuk Release Predictor & Character Timeline)
-- 22 insight charts (bisa embed & share)
-- AI Chat (tanya apa saja tentang One Piece)
-
-Mau contribute data atau feature? Welcome!
-
 ---
 
 # Terima Kasih!
 
 onepieceofdata.com
 
-Scan QR code
-
-*Pertanyaan? Diskusi?*
+![w:300](images/qr-slides.png) ![w:300](images/qr-onepieceofdata.png)

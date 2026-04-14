@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "marp --input-dir . --output dist/ --allow-local-files",
-    "serve": "marp --input-dir . --server --allow-local-files",
-    "build:pdf": "marp --input-dir . --output dist/ --allow-local-files --pdf"
+    "build": "marp --input-dir . --output dist/ --allow-local-files --html",
+    "serve": "marp --input-dir . --server --allow-local-files --html",
+    "build:pdf": "marp --input-dir . --output dist/ --allow-local-files --html --pdf"
   },
   "repository": {
     "type": "git",
