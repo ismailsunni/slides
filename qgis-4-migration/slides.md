@@ -4,7 +4,7 @@ theme: default
 paginate: true
 size: 16:9
 header: "QGIS 3 → QGIS 4 / Qt6"
-footer: "Ismail Sunni · Tech Lunch"
+footer: "Ismail Sunni · Camptocamp Tech Lunch"
 style: |
   section { font-size: 26px; }
   h1 { color: #2e7d32; }
@@ -16,7 +16,7 @@ style: |
 # QGIS 3 → QGIS 4 / Qt6
 ## Notes from migrating two plugins
 
-**Ismail Sunni** · Tech Lunch · 2026
+**Ismail Sunni** · Camptocamp Tech Lunch 2026 #3
 
 - **encoded-polyline** — ~200 LOC, no UI state
 - **QGIS Hub Plugin** — network, tree views, processing, mock-heavy tests
