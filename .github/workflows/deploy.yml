@@ -43,9 +43,13 @@ jobs:
             if [ -f "$dir/slides.html" ]; then
               cp "$dir/slides.html" "_site/$name/index.html"
             fi
-            # Copy images and other assets from source directory
+            # Copy images and other assets from source directory (including images/ subdir)
             if [ -d "$name" ]; then
-              find "$name" -maxdepth 1 -type f \( -name '*.png' -o -name '*.jpg' -o -name '*.svg' -o -name '*.gif' -o -name '*.webp' \) -exec cp {} "_site/$name/" \;
+              find "$name" -type f \( -name '*.png' -o -name '*.jpg' -o -name '*.svg' -o -name '*.gif' -o -name '*.webp' \) | while read -r f; do
+                rel="${f#$name/}"
+                mkdir -p "_site/$name/$(dirname "$rel")"
+                cp "$f" "_site/$name/$rel"
+              done
             fi
           done
 
