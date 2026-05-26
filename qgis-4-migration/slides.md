@@ -18,10 +18,41 @@ style: |
 
 **Ismail Sunni** · Camptocamp Tech Lunch 2026 #3
 
-- **encoded-polyline** — ~200 LOC, no UI state
-- **QGIS Hub Plugin** — network, tree views, processing, mock-heavy tests
+- [**encoded-polyline**](https://github.com/ismailsunni/qgis-encoded-polyline) — ~200 LOC, no UI state
+- [**QGIS Hub Plugin**](https://github.com/qgis/QGIS-Hub-Plugin) — network, tree views, processing, mock-heavy tests
 
 Both now dual-support QGIS 3 (Qt5) and QGIS 4 (Qt6).
+
+---
+
+# Meet the plugins
+
+<div class="columns">
+<div>
+
+### [encoded-polyline](https://github.com/ismailsunni/qgis-encoded-polyline)
+
+![w:380](images/encoded-polyline.png)
+
+Encode/decode Google-style polylines between QGIS line layers and strings. Small, no UI state.
+
+</div>
+<div>
+
+### [QGIS Hub Plugin](https://github.com/qgis/QGIS-Hub-Plugin)
+
+![w:380](images/qgis-hub-plugin.png)
+
+Browse and pull resources (styles, models, 3D, scripts) from the QGIS Hub directly inside QGIS.
+
+</div>
+</div>
+
+<style scoped>
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5em; }
+.columns h3 { margin: 0 0 0.3em; }
+.columns img { display: block; margin: 0 auto 0.4em; max-height: 280px; width: auto; }
+</style>
 
 ---
 
