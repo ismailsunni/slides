@@ -18,7 +18,7 @@ style: |
 
 **Ismail Sunni** · Camptocamp Tech Lunch 2026 #3
 
-- [**encoded-polyline**](https://github.com/ismailsunni/qgis-encoded-polyline) — ~200 LOC, no UI state
+- [**Encoded Polyline**](https://github.com/ismailsunni/qgis-encoded-polyline) — ~200 LOC, no UI state
 - [**QGIS Hub Plugin**](https://github.com/qgis/QGIS-Hub-Plugin) — network, tree views, processing, mock-heavy tests
 
 Both now dual-support QGIS 3 (Qt5) and QGIS 4 (Qt6).
@@ -30,7 +30,7 @@ Both now dual-support QGIS 3 (Qt5) and QGIS 4 (Qt6).
 <div class="columns">
 <div>
 
-### [encoded-polyline](https://github.com/ismailsunni/qgis-encoded-polyline)
+### [Encoded Polyline](https://github.com/ismailsunni/qgis-encoded-polyline)
 
 ![w:380](images/encoded-polyline.png)
 
@@ -58,7 +58,7 @@ Browse and pull resources (styles, models, 3D, scripts) from the QGIS Hub direct
 
 # Why now?
 
-- QGIS 4 ships Qt6
+- QGIS 4.0 shipped **6 March 2026** (4.0.2 out 1 May 2026) — on Qt6
 - PyQt5-only plugins **silently disappear** from users' QGIS 4 installs
 - Mechanical work is straightforward
 - The **interesting failures** are in:
@@ -228,6 +228,7 @@ Smaller download, fewer surprises in the security scanner.
 - **Tiny plugin:** ~half a day
 - **Mid-size plugin** (tests, network, UI): ~2 days
   - Most time in CI matrix + test-mock fixes, not the plugin code itself
+- **Use an LLM** — it speeds up the mechanical bits a lot, and gives you headroom to add features/tests/docs you'd otherwise skip
 
 ## Do it now
 
@@ -241,9 +242,9 @@ Easier to migrate before users start filing them.
 Questions?
 
 **Plugins:**
-- github.com/ismailsunni/qgis-encoded-polyline
-- github.com/qgis/QGIS-Hub-Plugin
+- [github.com/ismailsunni/qgis-encoded-polyline](https://github.com/ismailsunni/qgis-encoded-polyline)
+- [github.com/qgis/QGIS-Hub-Plugin](https://github.com/qgis/QGIS-Hub-Plugin)
 
 **Docs:**
-- plugins.qgis.org/docs/migrate-qgis4
-- plugins.qgis.org/docs/security-scanning
+- [plugins.qgis.org/docs/migrate-qgis4](https://plugins.qgis.org/docs/migrate-qgis4)
+- [plugins.qgis.org/docs/security-scanning](https://plugins.qgis.org/docs/security-scanning)
