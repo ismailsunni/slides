@@ -209,6 +209,33 @@ bandit -r .  &&  detect-secrets scan  &&  flake8
 
 ---
 
+# Security scan results
+
+<div class="columns">
+<div>
+
+### ✅ Clean
+
+![w:480](images/scan-result.png)
+
+</div>
+<div>
+
+### 🚫 Blocked
+
+![w:480](images/scan-result-bad.png)
+
+</div>
+</div>
+
+<style scoped>
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5em; }
+.columns h3 { margin: 0 0 0.3em; }
+.columns img { display: block; margin: 0 auto; max-height: 380px; width: auto; }
+</style>
+
+---
+
 # Packaging tip
 
 ```bash
@@ -240,6 +267,8 @@ Easier to migrate before users start filing them.
 # Thanks
 
 Questions?
+
+**Slides:** [ismailsunni.id/slides/qgis-4-migration](https://ismailsunni.id/slides/qgis-4-migration)
 
 **Plugins:**
 - [github.com/ismailsunni/qgis-encoded-polyline](https://github.com/ismailsunni/qgis-encoded-polyline)
