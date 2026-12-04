@@ -231,27 +231,118 @@ Scroll the infobox on the left while talking.
 
 ---
 
+<div class="kicker">The idea</div>
+
+# One Piece of Data
+
+<div class="text-2xl pb-6">Turn the fan wiki into <strong>structured data</strong> you can query.</div>
+
+<div class="grid grid-cols-[auto_auto_1fr] gap-4 items-center">
+
+```text
+{{Char Box
+| jname   = モンキー・D・ルフィ
+| first   = Chapter 1; Episode 1
+| bounty  = {{B|3,000,000,000}}<ref>…</ref>
+| blood   = F<ref>…</ref>
+| status  = Alive
+}}
+```
+
+<div class="text-4xl text-[var(--red)] font-bold">→</div>
+
+<div v-click class="whitespace-nowrap [&_table]:!text-sm [&_th]:!px-3 [&_td]:!px-3">
+
+| name | debut | bounty | blood |
+|---|---|---|---|
+| Monkey D. Luffy | 1 | 3,000,000,000 | F |
+| Roronoa Zoro | 3 | 1,111,000,000 | XF |
+| Nami | 8 | 366,000,000 | X |
+
+</div>
+</div>
+
+<!--
+One sentence: the wiki is written for humans to read; I want tables for code to query.
+Every question on the previous slides becomes a SQL query.
+-->
+
+---
+
+# Why Python, initially?
+
+<div class="kicker -mt-3 mb-4">2020: I just wanted to scrape a wiki</div>
+
+<div class="grid grid-cols-[1fr_17rem] gap-8">
+<div class="flex flex-col justify-between">
+<div class="grid gap-3 text-base content-start">
+  <div class="card !p-3 !bg-[var(--straw)]"><h3 class="!text-lg !mb-1">🕸️ The go-to for scraping</h3><code>requests</code> + <code>BeautifulSoup</code>: a page to a dict in 10 lines</div>
+  <div class="card !p-3"><h3 class="!text-lg !mb-1">📓 Explore in notebooks</h3><code>pandas</code> + charts, right next to the scraper</div>
+  <div class="card !p-3"><h3 class="!text-lg !mb-1">❤️ I already know it, and I like it</h3>A side project should be fun, not a new stack to learn</div>
+</div>
+<div v-click="1" class="self-end pb-4 text-2xl font-bold text-[var(--red)]">Even Luffy uses it <span class="text-4xl">⟶</span></div>
+</div>
+<img v-click="1" src="/images/luffy-python.jpg" class="h-[370px] w-full object-cover object-[50%_50%] rounded-lg shadow-lg" />
+</div>
+
+<!--
+Luffy (Gear Fourth, vs Katakuri) shouting "After him, Python!!": his snake-man form is literally called Python.
+-->
+
+---
+
 # The journey
 
 <div class="kicker -mt-2 mb-4">Commits per year in the pipeline repo</div>
 
-<div class="flex items-end justify-around h-48 border-b-2 border-[var(--navy)] px-4">
-  <div v-for="[y, n] in [[2020, 16], [2021, 0], [2022, 0], [2023, 36], [2024, 28], [2025, 69], [2026, 157]]" :key="y" class="flex flex-col items-center w-16">
-    <div class="text-sm font-semibold">{{ n }}</div>
-    <div class="w-12 rounded-t" :class="y === 2026 ? 'bg-[var(--red)]' : 'bg-[var(--ocean)]'" :style="{ height: n + 'px' }" />
-  </div>
-</div>
-<div class="flex justify-around px-4 text-base pt-1">
-  <div v-for="y in [2020, 2021, 2022, 2023, 2024, 2025, 2026]" :key="y" class="w-16 text-center">{{ y }}</div>
-</div>
-
-<div class="grid grid-cols-5 gap-3 text-sm pt-6">
-  <div class="card !p-3"><div class="kicker">2020</div>first scraper, CSV</div>
-  <div class="card !p-3"><div class="kicker">2023</div>notebooks, multiprocessing, first talk</div>
-  <div class="card !p-3"><div class="kicker">Dec 2024</div>refactor into a package</div>
-  <div class="card !p-3"><div class="kicker">Jul 2025</div>v2: Pydantic, DuckDB, API</div>
-  <div class="card !p-3"><div class="kicker">Nov 2025 →</div>onepieceofdata.com, weekly runs</div>
-</div>
+<svg viewBox="0 -45 860 385" class="w-full h-[400px] overflow-visible">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#12324f" stroke-opacity=".55" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#d62828" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+  </defs>
+  <line x1="20" y1="300" x2="840" y2="300" stroke="#12324f" stroke-width="2" />
+  <polygon points="40,300 40,280 170,300 300,300 430,255 560,265 690,214 820,104 820,300" fill="#1f6fb2" opacity=".12" />
+  <polyline points="40,280 170,300 300,300 430,255 560,265 690,214 820,104" fill="none" stroke="#1f6fb2" stroke-width="4" stroke-linejoin="round" />
+  <g fill="#1f6fb2" stroke="#fbf6ea" stroke-width="3">
+    <circle cx="40" cy="280" r="7" /><circle cx="170" cy="300" r="7" /><circle cx="300" cy="300" r="7" />
+    <circle cx="430" cy="255" r="8" fill="#d62828" /><circle cx="560" cy="265" r="7" /><circle cx="690" cy="214" r="7" />
+    <circle cx="820" cy="104" r="9" fill="#d62828" />
+  </g>
+  <g style="font-size:15px" fill="#1d2733" text-anchor="middle">
+    <text v-for="(y, i) in [2020, 2021, 2022, 2023, 2024, 2025, 2026]" :key="y" :x="40 + i * 130" y="325" style="font-weight:600">{{ y }}</text>
+  </g>
+  <g fill="white" stroke="#12324f" stroke-opacity=".15">
+    <rect x="66" y="-14" width="248" height="188" rx="6" /><rect x="476" y="-14" width="248" height="188" rx="6" />
+  </g>
+  <image href="/images/pycon-id-bandung-sm.jpg" x="70" y="-10" width="240" height="180" preserveAspectRatio="xMidYMid slice" />
+  <image href="/images/going-ohara-sm.jpg" x="480" y="-10" width="240" height="180" preserveAspectRatio="xMidYMid slice" />
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <g stroke="#12324f" stroke-opacity=".55" marker-end="url(#arr)">
+      <path d="M48 230 Q30 250 40 268" />
+      <path d="M205 258 Q215 282 238 292" />
+      <path d="M552 212 Q546 234 557 252" />
+      <path d="M706 252 Q688 244 689 227" />
+    </g>
+    <g stroke="#d62828" marker-end="url(#arr-red)">
+      <path d="M318 100 Q420 110 428 242" />
+      <path d="M728 70 Q800 60 815 92" />
+    </g>
+  </g>
+  <g style="font-size:15px" fill="#1d2733" text-anchor="middle">
+    <text x="190" y="-24" style="font-weight:700" fill="#d62828">🎤 PyCon ID, Bandung</text>
+    <text x="190" y="194">notebooks, charts</text>
+    <text x="600" y="-24" style="font-weight:700" fill="#d62828">🎤 Going Ohara, Jogja</text>
+    <text x="60" y="222">first scraper, CSV</text>
+    <text x="190" y="252" opacity=".7">busy with life 😅</text>
+    <text x="570" y="205">refactor into a package</text>
+    <text x="752" y="268">v2: Pydantic, DuckDB</text><text x="752" y="288" style="font-weight:700" fill="#12324f">🌐 website live</text>
+    <text x="795" y="200">weekly runs</text>
+  </g>
+</svg>
 
 <!--
 Side projects come in bursts. The website repo has another ~500 commits since Nov 2025.
