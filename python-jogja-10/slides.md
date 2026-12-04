@@ -1,18 +1,24 @@
 ---
-theme: seriph
+theme: default
 title: One Piece of Data
 info: Python Jogja — onepieceofdata.com
-class: text-center
+layout: cover
 transition: slide-left
+colorSchema: light
 mdc: true
+fonts:
+  sans: Inter
+  serif: Bricolage Grotesque
+  mono: JetBrains Mono
+  weights: '400,600,700,800'
 ---
 
-# One Piece of Data
+<div class="-mt-16">
+<img src="/header.png" class="mx-auto w-[70%]" />
 
-From a BeautifulSoup script to a weekly Python pipeline
+<div class="text-2xl pt-6 text-[var(--navy)]">From a BeautifulSoup script to a weekly Python pipeline</div>
 
-<div class="pt-8 opacity-70">
-Ismail Sunni · Python Jogja · December 2026
+<div class="pt-6 opacity-70">Ismail Sunni · Python Jogja · December 2026</div>
 </div>
 
 <!--
@@ -23,34 +29,37 @@ Ismail Sunni · Python Jogja · December 2026
 
 # Who am I?
 
-<div class="grid grid-cols-[2fr_1fr] items-center h-3/4">
+<div class="grid grid-cols-[3fr_2fr] gap-10 items-center pt-4">
 <div>
 
-- Ismail Sunni
+- **Ismail Sunni**
 - Software engineer @ Camptocamp
 - Open source geospatial (QGIS, Swiss Geo Admin)
-- One Piece fan
+- One Piece fan since forever
 - @ismailsunni
 
 </div>
-<div class="text-9xl text-center">🏴‍☠️</div>
+<div class="card text-center py-10">
+  <div class="text-8xl">🏴‍☠️</div>
+  <div class="kicker pt-4">Pythonista · Pirate</div>
+</div>
 </div>
 
 ---
 
 # What is One Piece?
 
-<div class="grid grid-cols-3 gap-y-10 pt-4 text-center">
-  <div><div class="text-5xl font-bold">1997</div><div class="opacity-70">first chapter, still running</div></div>
-  <div><div class="text-5xl font-bold">1,200</div><div class="opacity-70">chapters</div></div>
-  <div><div class="text-5xl font-bold">116</div><div class="opacity-70">volumes</div></div>
-  <div><div class="text-5xl font-bold">1,469</div><div class="opacity-70">characters</div></div>
-  <div><div class="text-5xl font-bold">27,071</div><div class="opacity-70">character appearances</div></div>
-  <div><div class="text-5xl font-bold">1</div><div class="opacity-70">One Piece</div></div>
+<div class="grid grid-cols-3 gap-5 pt-2 text-center">
+  <div class="card"><div class="stat">1997</div><div class="pt-2 opacity-70">first chapter, still running</div></div>
+  <div class="card"><div class="stat">1,200</div><div class="pt-2 opacity-70">chapters</div></div>
+  <div class="card"><div class="stat">116</div><div class="pt-2 opacity-70">volumes</div></div>
+  <div class="card"><div class="stat text-[var(--ocean)]">1,469</div><div class="pt-2 opacity-70">characters</div></div>
+  <div class="card"><div class="stat text-[var(--ocean)]">27,071</div><div class="pt-2 opacity-70">character appearances</div></div>
+  <div class="card"><div class="stat text-[var(--red)]">1</div><div class="pt-2 opacity-70">One Piece</div></div>
 </div>
 
-<div class="pt-10 text-center opacity-80">
-Luffy wants to become King of the Pirates by finding the treasure, the One Piece.
+<div class="pt-8 text-center">
+Luffy wants to become <strong>King of the Pirates</strong> by finding the treasure, the One Piece.
 </div>
 
 <!--
@@ -61,18 +70,21 @@ Luffy wants to become King of the Pirates by finding the treasure, the One Piece
 
 # Why?
 
-Fan questions that a re-read can't answer:
+<div class="kicker">Fan questions that a re-read can't answer</div>
 
-- Are arcs getting longer?
-- Who appears the most? Who disappeared the longest?
-- How many characters show up once and never again?
-- When will it end? 😭
+<div class="grid grid-cols-2 gap-4 pt-4">
+  <div class="card">📏 Are arcs getting longer?</div>
+  <div class="card">👀 Who appears the most?</div>
+  <div class="card">👻 Who disappeared the longest?</div>
+  <div class="card">😭 When will it end?</div>
+</div>
 
 <v-click>
 
-The answers are in the **One Piece Fandom Wiki**, but spread across thousands of messy pages.
-
-**→ So I reached for Python.**
+<div class="pt-8 text-center text-xl">
+The answers are in the <strong>One Piece Fandom Wiki</strong>, spread across thousands of messy pages.<br>
+<span class="inline-block pt-3 text-2xl font-bold text-[var(--red)]">→ So I reached for Python.</span>
+</div>
 
 </v-click>
 
@@ -80,24 +92,24 @@ The answers are in the **One Piece Fandom Wiki**, but spread across thousands of
 
 # The journey
 
-<div class="text-sm opacity-70 -mt-4 mb-2">Commits per year in the pipeline repo</div>
+<div class="kicker -mt-2 mb-4">Commits per year in the pipeline repo</div>
 
-<div class="flex items-end justify-around h-52 border-b-2 border-gray-400 px-4">
+<div class="flex items-end justify-around h-48 border-b-2 border-[var(--navy)] px-4">
   <div v-for="[y, n] in [[2020, 16], [2021, 0], [2022, 0], [2023, 36], [2024, 28], [2025, 69], [2026, 157]]" :key="y" class="flex flex-col items-center w-16">
-    <div class="text-sm">{{ n }}</div>
-    <div class="w-12 bg-[#5d8392] rounded-t" :style="{ height: n + 'px' }" />
+    <div class="text-sm font-semibold">{{ n }}</div>
+    <div class="w-12 rounded-t" :class="y === 2026 ? 'bg-[var(--red)]' : 'bg-[var(--ocean)]'" :style="{ height: n + 'px' }" />
   </div>
 </div>
 <div class="flex justify-around px-4 text-base pt-1">
   <div v-for="y in [2020, 2021, 2022, 2023, 2024, 2025, 2026]" :key="y" class="w-16 text-center">{{ y }}</div>
 </div>
 
-<div class="grid grid-cols-5 gap-4 text-base pt-6">
-  <div><b>2020</b><br>first scraper, CSV</div>
-  <div><b>2023</b><br>notebooks, multiprocessing, first talk</div>
-  <div><b>Dec 2024</b><br>refactor into a package</div>
-  <div><b>Jul 2025</b><br>v2: Pydantic, DuckDB, API</div>
-  <div><b>Nov 2025 →</b><br>onepieceofdata.com, weekly runs</div>
+<div class="grid grid-cols-5 gap-3 text-sm pt-6">
+  <div class="card !p-3"><div class="kicker">2020</div>first scraper, CSV</div>
+  <div class="card !p-3"><div class="kicker">2023</div>notebooks, multiprocessing, first talk</div>
+  <div class="card !p-3"><div class="kicker">Dec 2024</div>refactor into a package</div>
+  <div class="card !p-3"><div class="kicker">Jul 2025</div>v2: Pydantic, DuckDB, API</div>
+  <div class="card !p-3"><div class="kicker">Nov 2025 →</div>onepieceofdata.com, weekly runs</div>
 </div>
 
 <!--
@@ -106,20 +118,20 @@ Side projects come in bursts. The website repo has another ~500 commits since No
 
 ---
 
-# Previously on One Piece of Data (2023)
+# Previously on One Piece of Data <span class="opacity-50">(2023)</span>
 
-<div class="grid grid-cols-2 gap-8 pt-4">
-<div>
+<div class="grid grid-cols-2 gap-6 pt-2">
+<div class="card border-t-6 border-[var(--ocean)]">
 
-### The plan
+### 🗺️ The plan
 - BeautifulSoup
 - Scrape chapters and characters
 - Make charts in notebooks
 
 </div>
-<div>
+<div class="card border-t-6 border-[var(--red)]">
 
-### The reality
+### 🌊 The reality
 - Slow → `multiprocessing` everything
 - Data is not consistent
 - Data is not complete
@@ -130,8 +142,8 @@ Side projects come in bursts. The website repo has another ~500 commits since No
 
 <v-click>
 
-<div class="pt-8 text-center text-xl">
-A script on my laptop → <b>a pipeline that runs every week</b>
+<div class="pt-8 text-center text-2xl">
+A script on my laptop → <strong class="text-[var(--red)]!">a pipeline that runs every week</strong>
 </div>
 
 </v-click>
@@ -140,26 +152,24 @@ A script on my laptop → <b>a pipeline that runs every week</b>
 
 # Architecture
 
-<div class="flex items-center gap-2 pt-4 text-lg">
+<div class="flex items-center gap-2 pt-6 text-lg">
   <div class="box w-32">Fandom Wiki<br><span class="text-xs opacity-70">MediaWiki API</span></div>→
-  <div class="flex-1 border-2 border-dashed border-[#5d8392] rounded-lg p-3 pt-1">
-    <div class="text-sm text-center opacity-70 mb-1">Python · GitHub Actions, every Monday</div>
+  <div class="flex-1 border-2 border-dashed border-[var(--navy)] rounded-xl p-3 pt-1 bg-white/50">
+    <div class="kicker text-center mb-2">🐍 Python · GitHub Actions, every Monday</div>
     <div class="flex items-center gap-2">
-      <div class="box flex-1 bg-[#5d8392]/10">Scrape</div>→
-      <div class="box flex-1 bg-[#5d8392]/10">Parse +<br>validate</div>→
-      <div class="box flex-1 bg-[#5d8392]/10">Post-process<br><span class="text-xs opacity-70">14 steps</span></div>→
-      <div class="box flex-1 bg-[#5d8392]/10">DuckDB</div>
+      <div class="box py flex-1">Scrape</div>→
+      <div class="box py flex-1">Parse +<br>validate</div>→
+      <div class="box py flex-1">Post-process<br><span class="text-xs opacity-70">14 steps</span></div>→
+      <div class="box py flex-1">DuckDB</div>
     </div>
   </div>→
   <div class="box w-28">Supabase<br><span class="text-xs opacity-70">Postgres</span></div>→
   <div class="box w-24">React<br>website</div>
 </div>
 
-<div class="pt-8">
-
-- Python does **all** the data work
-- The website only reads from Supabase
-
+<div class="grid grid-cols-2 gap-6 pt-10">
+  <div class="card"><div class="kicker">Python</div>does <strong>all</strong> the data work</div>
+  <div class="card"><div class="kicker">The website</div>only reads from Supabase</div>
 </div>
 
 ---
@@ -179,26 +189,37 @@ A script on my laptop → <b>a pipeline that runs every week</b>
 
 # Scraping politely
 
+<div class="grid grid-cols-[3fr_2fr] gap-8 items-center">
+
 ```python
 @retry(
     stop=stop_after_attempt(3),
     wait=wait_exponential(multiplier=1, min=2, max=10),
-    retry=retry_if_exception_type((urllib3.exceptions.HTTPError, Exception)),
+    retry=retry_if_exception_type(
+        (urllib3.exceptions.HTTPError, Exception)
+    ),
 )
 def _make_request(self, params: dict) -> dict:
     params["format"] = "json"
-    url = f"https://onepiece.fandom.com/api.php?{urlencode(params)}"
-    self._rate_limit()  # wait between requests, back off on 429
+    url = f"{self.base_url}?{urlencode(params)}"
+    self._rate_limit()  # back off on 429
     ...
 ```
 
+<div>
+
 - Official API instead of fighting Cloudflare
-- Rate limit + retry with exponential backoff
-- Runs on GitHub Actions with only 2 workers. No rush, it's weekly
+- Rate limit + exponential backoff
+- Only 2 workers on GitHub Actions. No rush, it's weekly
+
+</div>
+</div>
 
 ---
 
 # Pydantic as the contract
+
+<div class="grid grid-cols-[3fr_2fr] gap-8 items-center">
 
 ```python
 class ChapterModel(BaseModel):
@@ -217,24 +238,39 @@ class ChapterModel(BaseModel):
         return v
 ```
 
-Scraper → **Pydantic** → DuckDB. Wrong data stops at the door, not in a chart.
+<div class="text-center">
+  <div class="box">Scraper</div>
+  <div class="py-1">↓</div>
+  <div class="box py">Pydantic</div>
+  <div class="py-1">↓</div>
+  <div class="box">DuckDB</div>
+  <div class="pt-5">Wrong data stops <strong>at the door</strong>, not in a chart.</div>
+</div>
+</div>
 
 ---
 
 # DuckDB: the source of truth
 
+<div class="grid grid-cols-[3fr_2fr] gap-8 items-center">
+
 ```sql
 -- Who appears the most?
 SELECT character, count(*) AS chapters
-FROM coc            -- character of chapter: 27,071 rows
+FROM coc  -- character of chapter: 27,071 rows
 GROUP BY character
 ORDER BY chapters DESC
 LIMIT 5;
 ```
 
-- One file, no server, very fast analytical SQL
-- Released as a GitHub release asset, so each weekly run restores the last snapshot
+<div>
+
+- One file, no server, fast analytical SQL
+- Each weekly run restores the last snapshot from a GitHub release
 - Exported to Supabase (Postgres) for the website
+
+</div>
+</div>
 
 ---
 layout: section
@@ -247,6 +283,8 @@ layout: section
 
 # One character, many names
 
+<div class="grid grid-cols-[2fr_3fr] gap-8 items-center">
+
 ```json
 {
   "\"Lucy\"": "Sabo",
@@ -256,27 +294,32 @@ layout: section
 }
 ```
 
+<div>
+
 - The wiki has separate pages for disguises and code names
-- Without merging, "Lucy" becomes a different character from Sabo
-- `make merge-characters` → appearances are moved to the real character
-- Only a fan knows that Lucy is Sabo
+- Without merging, "Lucy" is a different character from Sabo
+- `make merge-characters` moves appearances to the real character
+- Only a fan knows that **Lucy is Sabo**
+
+</div>
+</div>
 
 ---
 
 # Real data breaks your regex
 
-<div class="grid grid-cols-2 gap-8">
-<div>
+<div class="grid grid-cols-2 gap-6 pt-2">
+<div class="card">
 
-### Bounties
+### 💰 Bounties
 - Buggy: a "special case"
 - Crown bounties
 - Bounty history: several values per character
 
 </div>
-<div>
+<div class="card">
 
-### Blood types (raw values)
+### 🩸 Blood types <span class="text-base font-normal opacity-60">raw values</span>
 - `F`, `S`, `X`, `XF`
 - `S (RH-)`
 - `X (, Green Blood, )`
@@ -289,27 +332,43 @@ layout: section
 
 # Data the wiki never states
 
-- **Arc ↔ saga ↔ chapter** links computed from chapter ranges
-- **Appearance analytics**: first and last appearance, longest gap, streaks
-- **Importance score**: weighted from appearances, covers, bounty, affiliation (weights in YAML)
-- Plus: birth dates, devil fruits, haki, occupations, affiliations, origin region…
+<div class="grid grid-cols-2 gap-5">
+  <div class="card"><div class="kicker">Structure</div>Arc ↔ saga ↔ chapter links, computed from chapter ranges</div>
+  <div class="card"><div class="kicker">Appearances</div>First and last appearance, longest gap, streaks</div>
+  <div class="card"><div class="kicker">Importance score</div>Weighted from appearances, covers, bounty, affiliation</div>
+  <div class="card"><div class="kicker">And more</div>Birth dates, devil fruits, haki, occupations, origin region…</div>
+</div>
 
-<div class="pt-6 opacity-80">
-14 post-processing steps, each one a <code>make</code> target with a <code>--dry-run</code>.
+<div class="pt-8 text-center">
+<strong>14 post-processing steps</strong>, each one a <code>make</code> target with a <code>--dry-run</code>.
 </div>
 
 ---
 
 # Challenge: a manga that never stops
 
+<div class="grid grid-cols-[1fr_auto_1fr_auto_1fr] items-center gap-x-3 gap-y-6 pt-2 text-base">
+  <div class="box">⏰ Monday 22:00 WIB<br><span class="text-xs opacity-70">retry on Tuesday</span></div><span>→</span>
+  <div class="box">new chapter on the wiki?<br><span class="text-xs opacity-70">check_new_chapter.py</span></div><span>→</span>
+  <div class="box py">make update-new-chapter</div>
+  <div class="col-start-5 text-center -my-5">↓</div>
+  <div class="box">rebuild site</div><span>←</span>
+  <div class="box">sync Supabase</div><span>←</span>
+  <div class="box">commit data + DB release</div>
+</div>
+
+<div class="pt-8">
+
 - New chapter every week → the pipeline is never "done"
-- GitHub Actions: Monday 22:00 WIB, retry on Tuesday
-- `check_new_chapter.py` → `make update-new-chapter` → commit data → sync Supabase → rebuild site
 - The wiki changes under you: renames, edits, new infobox formats
+
+</div>
 
 ---
 
-# War story: the missing 11 chapters (Nov 2026)
+# War story: the missing 11 chapters
+
+<div class="kicker -mt-2 mb-4">November 2026</div>
 
 <v-clicks>
 
@@ -326,19 +385,26 @@ layout: section
 
 # Lesson: fail loudly
 
+<div class="grid grid-cols-[3fr_2fr] gap-8 items-center">
+
 ```python
 # simplified, before
 for chapter in chapters:
     try:
         insert(chapter)
     except Exception as e:
-        logger.error(f"Failed to insert chapter {chapter}: {e}")
-        continue   # 🙈
+        logger.error(f"Failed: {chapter}: {e}")
+        continue  # 🙈
 ```
 
+<div>
+
 - A partial database must **never** be synced
-- Check counts before syncing: the chapter count must not go down
+- Check counts before syncing: chapters must not go down
 - Logs nobody reads are not monitoring
+
+</div>
+</div>
 
 ---
 layout: section
@@ -348,9 +414,13 @@ layout: section
 ## onepieceofdata.com
 
 ---
-layout: iframe
-url: https://onepieceofdata.com
----
+
+# onepieceofdata.com
+
+<div class="browser h-[400px]">
+  <div class="browser-bar"><i /><i /><i /><span>onepieceofdata.com</span></div>
+  <iframe src="https://onepieceofdata.com" class="w-full border-0" />
+</div>
 
 <!--
 Characters, devil fruits, affiliations, arcs, chapters, analytics, games.
@@ -360,49 +430,61 @@ Characters, devil fruits, affiliations, arcs, chapters, analytics, games.
 
 # Cast keeps growing
 
-<iframe src="https://onepieceofdata.com/embed/insights/cast-complexity" class="w-full h-[85%] rounded border-0 bg-white" />
+<div class="browser h-[400px]">
+  <iframe src="https://onepieceofdata.com/embed/insights/cast-complexity" class="w-full border-0" />
+</div>
 
 ---
 
 # Arcs are getting longer
 
-<iframe src="https://onepieceofdata.com/embed/insights/saga-pacing" class="w-full h-[85%] rounded border-0 bg-white" />
+<div class="browser h-[400px]">
+  <iframe src="https://onepieceofdata.com/embed/insights/saga-pacing" class="w-full border-0" />
+</div>
 
 ---
 
 # One-arc wonders
 
-<iframe src="https://onepieceofdata.com/embed/insights/wonders-distribution" class="w-full h-[85%] rounded border-0 bg-white" />
+<div class="browser h-[400px]">
+  <iframe src="https://onepieceofdata.com/embed/insights/wonders-distribution" class="w-full border-0" />
+</div>
 
 ---
 
 # Bounties are not linear
 
-<iframe src="https://onepieceofdata.com/embed/insights/bounty-jumps" class="w-full h-[85%] rounded border-0 bg-white" />
+<div class="browser h-[400px]">
+  <iframe src="https://onepieceofdata.com/embed/insights/bounty-jumps" class="w-full border-0" />
+</div>
 
 ---
 
 # Longest disappearances
 
-<iframe src="https://onepieceofdata.com/embed/insights/gap-analysis" class="w-full h-[85%] rounded border-0 bg-white" />
+<div class="browser h-[400px]">
+  <iframe src="https://onepieceofdata.com/embed/insights/gap-analysis" class="w-full border-0" />
+</div>
 
 ---
 
 # Takeaways
 
-- Build something around a thing you love; it keeps you going for years
-- Validate at the boundaries (Pydantic)
-- Fail loudly
-- Boring tools (DuckDB, uv, make) are good tools
-- Domain knowledge shapes the data model
+<div class="grid grid-cols-2 gap-4">
+  <div class="card"><div class="kicker">01</div>Build something around a thing you love</div>
+  <div class="card"><div class="kicker">02</div>Validate at the boundaries (Pydantic)</div>
+  <div class="card"><div class="kicker">03</div>Fail loudly</div>
+  <div class="card"><div class="kicker">04</div>Boring tools (DuckDB, uv, make) are good tools</div>
+  <div class="card col-span-2 text-center"><div class="kicker">05</div>Domain knowledge shapes the data model</div>
+</div>
 
 ---
 layout: center
-class: text-center
+class: end-slide text-center
 ---
 
 # Python is fun, indeed
 
-**onepieceofdata.com**
+<div class="text-2xl pt-2">onepieceofdata.com</div>
 
-Thank you! · @ismailsunni
+<div class="pt-8 opacity-80">Thank you! · @ismailsunni</div>
