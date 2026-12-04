@@ -828,6 +828,101 @@ Characters, devil fruits, affiliations, arcs, chapters, analytics, games.
 
 ---
 
+<div class="kicker">😭 The last fan question</div>
+
+# When will One Piece end?
+
+<div class="grid grid-cols-2 gap-3 text-sm -mt-2">
+  <div class="card !p-3">
+    <div class="kicker">Signal 1 · The rate</div>
+    <div class="font-bold text-[var(--navy)] pb-1.5">Oda found his floor</div>
+    <div class="flex gap-1.5 text-center text-xs">
+      <div v-for="[w, r] in [[26, '33.1'], [52, '33.5'], [104, '33.7'], [156, '33.4'], [260, '34.2']]" :key="w" class="flex-1 rounded bg-[var(--paper)] py-1"><div class="opacity-60">last {{ w }}</div><div class="font-bold text-sm">{{ r }}</div></div>
+    </div>
+    <div class="text-xs opacity-60 pt-1.5">chapters/year over the last N chapters. Forecast at the slowest: <strong>33.1</strong></div>
+  </div>
+  <div class="card !p-3">
+    <div class="kicker">Signal 2 · Arc inflation</div>
+    <div class="font-bold text-[var(--navy)] pb-1.5">Arcs keep getting longer</div>
+    <div class="grid grid-cols-[5.5rem_1fr_2.2rem] gap-x-2 gap-y-0.5 items-center text-xs">
+      <div class="contents"><span class="text-right opacity-70">ch 1–300</span><div class="h-2.5 rounded-r bg-[var(--ocean)]" style="width:31%"></div><span class="opacity-70">23.2</span></div>
+      <div class="contents"><span class="text-right opacity-70">ch 301–600</span><div class="h-2.5 rounded-r bg-[var(--ocean)]" style="width:37%"></div><span class="opacity-70">27.3</span></div>
+      <div class="contents"><span class="text-right opacity-70">ch 601–900</span><div class="h-2.5 rounded-r bg-[var(--ocean)]" style="width:81%"></div><span class="opacity-70">60.0</span></div>
+      <div class="contents"><span class="text-right opacity-70">ch 901–1200</span><div class="h-2.5 rounded-r bg-[var(--red)]" style="width:100%"></div><span class="font-bold text-[var(--red)]">74.5</span></div>
+    </div>
+    <div class="text-xs opacity-60 pt-1.5">average chapters per arc · Wano alone: 149 chapters, 4.1 years</div>
+  </div>
+  <div class="card !p-3">
+    <div class="kicker">Signal 3 · Saga size</div>
+    <div class="font-bold text-[var(--navy)] pb-1.5">The Final Saga is already huge</div>
+    <div class="grid grid-cols-[5.5rem_1fr_2.2rem] gap-x-2 gap-y-0.5 items-center text-xs">
+      <div class="contents"><span class="text-right opacity-70">Wano</span><div class="h-2.5 rounded-r bg-[var(--ocean)]" style="width:100%"></div><span class="opacity-70">149</span></div>
+      <div class="contents"><span class="text-right opacity-70">Dressrosa</span><div class="h-2.5 rounded-r bg-[var(--ocean)]" style="width:99%"></div><span class="opacity-70">148</span></div>
+      <div class="contents"><span class="text-right opacity-70">Final</span><div class="h-2.5 rounded-r bg-[var(--red)]" style="width:96%"></div><span class="font-bold text-[var(--red)]">143</span></div>
+      <div class="contents"><span class="text-right opacity-70">Water 7</span><div class="h-2.5 rounded-r bg-[var(--ocean)]" style="width:93%"></div><span class="opacity-70">139</span></div>
+      <div class="contents"><span class="text-right opacity-70">average</span><div class="h-2.5 rounded-r bg-[var(--ocean)]" style="width:71%"></div><span class="opacity-70">106</span></div>
+    </div>
+    <div class="text-xs opacity-60 pt-1.5">3rd longest saga ever, and nowhere near done</div>
+  </div>
+  <div class="card !p-3">
+    <div class="kicker">Signal 4 · Endgame tell</div>
+    <div class="font-bold text-[var(--navy)] pb-1.5">He stopped opening threads</div>
+    <div class="grid grid-cols-[5.5rem_1fr_2.2rem] gap-x-2 gap-y-0.5 items-center text-xs">
+      <div class="contents"><span class="text-right opacity-70">Dressrosa</span><div class="h-2.5 rounded-r bg-[var(--ocean)]" style="width:100%"></div><span class="opacity-70">3.8</span></div>
+      <div class="contents"><span class="text-right opacity-70">Zou</span><div class="h-2.5 rounded-r bg-[var(--ocean)]" style="width:68%"></div><span class="opacity-70">2.6</span></div>
+      <div class="contents"><span class="text-right opacity-70">Whole Cake</span><div class="h-2.5 rounded-r bg-[var(--ocean)]" style="width:63%"></div><span class="opacity-70">2.4</span></div>
+      <div class="contents"><span class="text-right opacity-70">Wano</span><div class="h-2.5 rounded-r bg-[var(--ocean)]" style="width:26%"></div><span class="opacity-70">1.0</span></div>
+      <div class="contents"><span class="text-right opacity-70">Egghead</span><div class="h-2.5 rounded-r bg-[var(--ocean)]" style="width:39%"></div><span class="opacity-70">1.5</span></div>
+      <div class="contents"><span class="text-right opacity-70">Elbaph</span><div class="h-2.5 rounded-r bg-[var(--red)]" style="width:11%"></div><span class="font-bold text-[var(--red)]">0.4</span></div>
+    </div>
+    <div class="text-xs opacity-60 pt-1.5">new major characters per 10 chapters · closing, not opening</div>
+  </div>
+</div>
+
+<!--
+Recomputed on the db-chapter-1200 snapshot (Nov 30, 2026); the Instagram carousel used data through ch. 1190.
+Signal 1: chapters/year over the last 26, 52, 104, 156, 260 chapters.
+Signal 2: mean arc length, arcs grouped by start chapter into four equal slices of 1–1200.
+Signal 3: saga lengths from the saga table; average of finished sagas ≈ 106.
+Signal 4: characters whose first appearance is in the arc and importance tier S/A/B, per 10 chapters (arcs ≥ 20 chapters, Dressrosa onward).
+-->
+
+---
+
+# So… how many chapters left?
+
+<div class="grid grid-cols-[3fr_2fr] gap-8">
+<div class="flex flex-col gap-2.5 text-base">
+  <div class="text-sm opacity-70">Each scenario is a different structure, converted to a date at 33.1 chapters/year</div>
+  <div class="flex items-center gap-3 "><span class="flex-1">Elbaph wraps, one short finale</span><span class="font-mono text-xs opacity-60">ch 1290</span><span class="w-12 text-right font-bold text-[var(--red)]">2029</span></div>
+  <div class="h-1 rounded bg-[#ece3cc] -mt-1.5"><div class="h-1 rounded bg-[var(--straw)]" style="width:30%"></div></div>
+  <div class="flex items-center gap-3 "><span class="flex-1">Final Saga = 2× Wano</span><span class="font-mono text-xs opacity-60">ch 1355</span><span class="w-12 text-right font-bold text-[var(--red)]">2031</span></div>
+  <div class="h-1 rounded bg-[#ece3cc] -mt-1.5"><div class="h-1 rounded bg-[var(--straw)]" style="width:51%"></div></div>
+  <div class="flex items-center gap-3 font-bold text-[var(--ocean)]"><span class="flex-1">▸ Elbaph + 2 major arcs + epilogue</span><span class="font-mono text-xs opacity-60">ch 1385</span><span class="w-12 text-right font-bold text-[var(--ocean)]">2032</span></div>
+  <div class="h-1 rounded bg-[#ece3cc] -mt-1.5"><div class="h-1 rounded bg-[var(--ocean)]" style="width:61%"></div></div>
+  <div class="flex items-center gap-3 "><span class="flex-1">Elbaph + 3 major arcs</span><span class="font-mono text-xs opacity-60">ch 1429</span><span class="w-12 text-right font-bold text-[var(--red)]">2033</span></div>
+  <div class="h-1 rounded bg-[#ece3cc] -mt-1.5"><div class="h-1 rounded bg-[var(--straw)]" style="width:75%"></div></div>
+  <div class="flex items-center gap-3 "><span class="flex-1">Final Saga = 3× Wano</span><span class="font-mono text-xs opacity-60">ch 1504</span><span class="w-12 text-right font-bold text-[var(--red)]">2036</span></div>
+  <div class="h-1 rounded bg-[#ece3cc] -mt-1.5"><div class="h-1 rounded bg-[var(--straw)]" style="width:100%"></div></div>
+  <div class="text-xs opacity-60 pt-1">Elbaph ends ~ch 1207 · a post-timeskip major arc ≈ 74 chapters · epilogue ≈ 30</div>
+</div>
+<div v-click class="card !p-5 text-center flex flex-col justify-center">
+  <div class="kicker">The verdict</div>
+  <div class="font-[Bricolage_Grotesque] font-extrabold text-7xl text-[var(--ocean)] leading-none py-2">2032</div>
+  <div class="text-sm opacity-70">realistic band 2031–2034</div>
+  <div class="flex justify-center gap-4 pt-3 text-sm"><div><div class="stat !text-2xl">~1385</div>final chapter</div><div><div class="stat !text-2xl">~185</div>to go</div></div>
+  <div class="text-xs pt-3 text-left border-l-4 border-[var(--straw)] pl-2">Every estimate so far, including Oda's "about five more years", landed <strong>short</strong>. Treat 2032 as a floor; bet on <strong>2033</strong>.</div>
+</div>
+</div>
+
+<!--
+Rate barely matters; the arc count is everything.
+Weak link: the pick implies a Final Saga of ~328 chapters, 2.2× Wano, the longest saga Oda has finished.
+Full version: the onepieceofdata Instagram carousel.
+-->
+
+---
+
 # Games: Poneglyph
 
 <div class="grid grid-cols-[3fr_1fr] gap-6 items-center">
