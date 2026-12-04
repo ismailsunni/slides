@@ -1,7 +1,7 @@
 ---
 theme: default
 title: One Piece of Data
-info: Python Jogja — onepieceofdata.com
+info: Python Jogja 10th Anniversary — onepieceofdata.com
 layout: cover
 transition: slide-left
 colorSchema: light
@@ -18,7 +18,7 @@ fonts:
 
 <div class="text-2xl pt-6 text-[var(--navy)]">From a BeautifulSoup script to a weekly Python pipeline</div>
 
-<div class="pt-6 opacity-70">Ismail Sunni · Python Jogja · December 2026</div>
+<div class="pt-6 opacity-70">Ismail Sunni · Python Jogja 10th Anniversary · December 2026</div>
 </div>
 
 <!--
