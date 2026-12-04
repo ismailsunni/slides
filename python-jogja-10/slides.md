@@ -88,6 +88,35 @@ Luffy wants to become <strong>King of the Pirates</strong> by finding the treasu
 -->
 
 ---
+layout: full
+class: '!p-0 bg-[var(--navy)]!'
+---
+
+<div class="grid grid-cols-[1fr_15rem] h-full">
+  <div class="relative h-full overflow-hidden">
+    <img src="/images/chapter-863.jpg" class="absolute inset-0 h-full w-full object-cover" />
+    <img v-click="1" src="/images/all-characters-2026.jpg" class="absolute inset-0 h-full w-full object-contain bg-[var(--navy)]" />
+  </div>
+  <div class="flex flex-col justify-center gap-6 px-6 text-[var(--paper)]">
+    <div>
+      <div class="kicker !text-[var(--straw)]">2017 poll</div>
+      <div class="stat !text-[var(--paper)]">600+</div>
+      <div class="opacity-80">characters on one poster</div>
+    </div>
+    <div v-click="1">
+      <div class="kicker !text-[var(--straw)]">2026 poll</div>
+      <div class="stat !text-[var(--straw)]">1,567</div>
+      <div class="opacity-80">characters</div>
+    </div>
+  </div>
+</div>
+
+<!--
+Chapter 863 color spread (2017, 20th anniversary): "ONE PIECE ALL CHARACTERS", for the 6th character popularity poll with 600+ characters.
+Click: mosaic of all 1,567 characters in the 2026 WT100 poll, built from the onepieceofdata poll images (Luffy, rank 1, in the centre).
+-->
+
+---
 
 # Why do people love it?
 
