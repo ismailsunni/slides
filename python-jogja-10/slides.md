@@ -384,7 +384,7 @@ A script on my laptop → <strong class="text-[var(--red)]!">a pipeline that run
 
 # Architecture
 
-<div class="flex items-center gap-2 pt-6 text-lg">
+<div class="flex items-center gap-2 -mt-2 text-base">
   <div class="box w-32">Fandom Wiki<br><span class="text-xs opacity-70">MediaWiki API</span></div>→
   <div class="flex-1 border-2 border-dashed border-[var(--navy)] rounded-xl p-3 pt-1 bg-white/50">
     <div class="kicker text-center mb-2">🐍 Python · GitHub Actions, every Monday</div>
@@ -396,13 +396,40 @@ A script on my laptop → <strong class="text-[var(--red)]!">a pipeline that run
     </div>
   </div>→
   <div class="box w-28">Supabase<br><span class="text-xs opacity-70">Postgres</span></div>→
-  <div class="box w-24">React<br>website</div>
+  <div class="border-2 border-dashed border-[var(--navy)] rounded-xl p-2 pt-1 bg-white/50 w-36">
+    <div class="kicker text-center mb-1 !text-[0.65rem]">Outputs</div>
+    <div class="flex flex-col gap-1.5 text-sm">
+      <div class="box !py-1">🌐 Website</div>
+      <div class="box !py-1">🎮 Games</div>
+      <div class="box !py-1">📝 Content</div>
+    </div>
+  </div>
 </div>
 
-<div class="grid grid-cols-2 gap-6 pt-10">
-  <div class="card"><div class="kicker">Python</div>does <strong>all</strong> the data work</div>
-  <div class="card"><div class="kicker">The website</div>only reads from Supabase</div>
+<div class="grid grid-cols-2 gap-5 pt-5 text-sm [&_li]:!my-1">
+<div v-click class="card !p-4">
+  <div class="kicker">✅ Parse + validate</div>
+  <ul class="!mt-1">
+    <li><strong>Pydantic</strong> per row: chapter &gt; 0, name not empty</li>
+    <li><strong>Complete?</strong> Every chapter from 1 to the latest exists</li>
+    <li><strong>Shrunk?</strong> 2% fewer rows than last week fails the run</li>
+  </ul>
 </div>
+<div v-click class="card !p-4">
+  <div class="kicker">🛠️ Post-process</div>
+  <ul class="!mt-1">
+    <li>Status "Destroyed"? <strong>Not a character</strong>, it's the Going Merry</li>
+    <li><code>Gomu Gomu no Mi (Hito Hito no Mi, Model: Nika)</code> → one fruit; Blackbeard → two</li>
+    <li><code>Grand Line (Dressrosa)</code> → region <strong>New World</strong></li>
+    <li><strong>Importance tier</strong> S–D: appearances, sagas, bounty…</li>
+  </ul>
+</div>
+</div>
+
+<!--
+Python does all the data work; the website only reads from Supabase.
+Validation came from the missing-chapters war story (later).
+-->
 
 ---
 
@@ -417,7 +444,20 @@ A script on my laptop → <strong class="text-[var(--red)]!">a pipeline that run
 | notebooks | package + `click` + `make` | one command per week |
 | `requirements.txt` | `uv`, `ruff`, `pytest` | fast and boring (good boring) |
 
+<div v-click class="pt-6 flex justify-center">
+  <ClaudeSpinner />
+</div>
+
 ---
+layout: section
+---
+
+# Under the hood
+## three decisions, up close
+
+---
+
+<div class="kicker">Decision 1 · MediaWiki API + tenacity</div>
 
 # Scraping politely
 
@@ -448,6 +488,8 @@ def _make_request(self, params: dict) -> dict:
 </div>
 
 ---
+
+<div class="kicker">Decision 2 · Pydantic</div>
 
 # Pydantic as the contract
 
@@ -482,6 +524,8 @@ class ChapterModel(BaseModel):
 
 ---
 
+<div class="kicker">Decision 3 · DuckDB → Supabase</div>
+
 # DuckDB: the source of truth
 
 <div class="grid grid-cols-[3fr_2fr] gap-8 items-center">
@@ -515,41 +559,75 @@ layout: section
 
 # One character, many names
 
-<div class="grid grid-cols-[2fr_3fr] gap-8 items-center">
-
-```json
-{
-  "\"Lucy\"": "Sabo",
-  "Mr._1": "Daz_Bonez",
-  "Mr._3": "Galdino",
-  ...
-}
-```
-
-<div>
-
-- The wiki has separate pages for disguises and code names
-- Without merging, "Lucy" is a different character from Sabo
-- `make merge-characters` moves appearances to the real character
-- Only a fan knows that **Lucy is Sabo**
-
+<div class="grid grid-cols-3 gap-4">
+<div class="card !p-4">
+  <div class="kicker">🎭 Disguises & code names</div>
+  <div class="text-xs opacity-60 pb-2">wiki: separate pages, one person</div>
+  <div class="flex flex-col gap-1.5 text-sm">
+    <div><code>"Lucy"</code> → Sabo</div>
+    <div><code>Corazon</code> → Donquixote Rosinante</div>
+    <div><code>Mr._1</code> → Daz Bonez</div>
+    <div><code>Fake_Luffy</code> → Demalo Black</div>
+    <div><code>Bull_Masked_Man</code> → Rob Lucci</div>
+    <div><code>Brahm · Arrow · Hyota</code> → Barrel</div>
+  </div>
+</div>
+<div class="card !p-4">
+  <div class="kicker">✍️ Typos</div>
+  <div class="text-xs opacity-60 pb-2">wiki: links to the wrong spelling</div>
+  <div class="flex flex-col gap-1.5 text-sm">
+    <div><code>Belldonna</code> → Belladonna</div>
+    <div><code>Dalmation</code> → Dalmatian</div>
+    <div><code>Collun</code> → Colon</div>
+    <div><code>Dogura</code> → Dogra</div>
+    <div><code>Bellemere</code> → Bell-mère</div>
+    <div><code>Bentham\u200e</code> → Bentham 👻</div>
+  </div>
+</div>
+<div class="card !p-4">
+  <div class="kicker">🗳️ Poll vs wiki</div>
+  <div class="text-xs opacity-60 pb-2">2026 poll: official romanization</div>
+  <div class="flex flex-col gap-1.5 text-sm">
+    <div><code>ALADDIN</code> → Aladine</div>
+    <div><code>DAEDALUS</code> → Daidalos</div>
+    <div><code>CUB</code> → Kabu</div>
+    <div><code>SPEED JIL</code> → Speed Jiru</div>
+    <div><code>KOMBU</code> → Konbu</div>
+    <div><code>Going Merry</code> → <em>not a character</em></div>
+  </div>
 </div>
 </div>
+
+<div v-click class="pt-5 text-center text-base">
+<strong>185</strong> aliases + <strong>32</strong> poll overrides, kept as JSON. Only a fan knows that…
+<div class="flex justify-center gap-8 pt-3">
+  <div v-for="[img, a, b] in [['usopp', 'Sogeking', 'Usopp'], ['denjiro', 'Kyoshiro', 'Denjiro'], ['law', 'Trafalgar Law', 'Trafalgar D. Water Law']]" :key="img" class="flex items-center gap-3 text-left">
+    <img :src="`/images/faces/${img}.png`" class="w-16 h-16 rounded-full object-cover bg-white shadow" />
+    <div class="leading-tight"><span class="opacity-70">{{ a }} is</span><br><strong>{{ b }}</strong></div>
+  </div>
+</div>
+</div>
+
+<!--
+data/character_aliases.json: 185 entries; `make merge-characters` moves appearances to the real character.
+data/poll_overrides.json: 32 poll names that fuzzy matching couldn't resolve. Going Merry got votes in the poll.
+-->
 
 ---
 
 # Real data breaks your regex
 
-<div class="grid grid-cols-2 gap-6 pt-2">
-<div class="card">
+<div class="grid grid-cols-[3fr_2fr] gap-6 pt-2">
+<div class="card text-base">
 
 ### 💰 Bounties
-- Buggy: a "special case"
-- Crown bounties
-- Bounty history: several values per character
+- `if name == "Buggy": bounty = 3_189_000_000` 😅
+- Marines get stars: `At least ★★★★★ (500,000,000)`
+- Switching sides: Jango, pirate ¥9M → Marine "at least ¥1M"
+- History: Luffy has **7** bounties in one field
 
 </div>
-<div class="card">
+<div class="card text-base">
 
 ### 🩸 Blood types <span class="text-base font-normal opacity-60">raw values</span>
 - `F`, `S`, `X`, `XF`
@@ -577,6 +655,56 @@ layout: section
 
 ---
 
+# Why not just ask AI?
+
+<div class="grid grid-cols-2 gap-5 pt-1">
+<div class="card !p-4 border-t-4 border-[var(--straw)]">
+  <div class="kicker">🐍 Python + rules</div>
+  <div class="text-sm opacity-70 pb-2">for structured fields: infobox, chapter lists</div>
+  <ul class="text-base !mt-0 [&_li]:!my-1">
+    <li><strong>Exact:</strong> a bounty is a number, not a guess</li>
+    <li><strong>Repeatable:</strong> same wiki → same rows, every Monday</li>
+    <li><strong>Testable:</strong> Pydantic + <code>pytest</code>, diff week to week</li>
+    <li><strong>Free and fast:</strong> 1,200 chapters, no tokens</li>
+  </ul>
+</div>
+<div class="card !p-4 border-t-4 border-[#d97757]">
+  <div class="kicker !text-[#d97757]">🤖 LLM</div>
+  <div class="text-sm opacity-70 pb-2">for prose: what happens in a chapter</div>
+  <ul class="text-base !mt-0 [&_li]:!my-1">
+    <li><strong>Story graph:</strong> who fights, allies, betrays whom</li>
+    <li><strong>Chat:</strong> ask the data in plain language</li>
+    <li><strong>Writing the code</strong> (✻ Bamboozling…)</li>
+    <li>Output still goes through a validation gate</li>
+  </ul>
+</div>
+</div>
+
+<div v-click class="pt-6 text-center text-lg">
+"How many chapters is Luffy in?" An LLM <em>estimates</em>. SQL <em>counts</em>: <strong>1,021 of 1,200</strong>.
+</div>
+
+<div v-click class="pt-5 flex justify-center">
+  <div class="bg-[#d97757] text-white rounded-xl px-7 py-2 shadow-lg -rotate-1 text-center leading-tight">
+    <div class="text-base">💸 But the <strong class="!text-white">Claude API</strong> is expensive. The story graph alone:</div>
+    <div class="text-3xl font-bold pt-1">150+ USD ≈ one month of UMR Jogja</div>
+  </div>
+</div>
+
+<!--
+Counting and aggregating is a database job. LLMs are great at reading prose, bad at exact counts over 27k rows.
+Story graph: graph/anthropic_extract.py and llm_extract.py, triples checked by _valid_triple. Chat: rag/.
+Luffy count from coc table, Dec 2026.
+-->
+
+---
+layout: section
+---
+
+# Lessons learned
+
+---
+
 # Challenge: a manga that never stops
 
 <div class="grid grid-cols-[1fr_auto_1fr_auto_1fr] items-center gap-x-3 gap-y-6 pt-2 text-base">
@@ -600,7 +728,7 @@ layout: section
 
 # War story: the missing 11 chapters
 
-<div class="kicker -mt-2 mb-4">November 2026</div>
+<div class="kicker -mt-2 mb-4">Last Tuesday 😱</div>
 
 <v-clicks>
 
@@ -700,14 +828,43 @@ Characters, devil fruits, affiliations, arcs, chapters, analytics, games.
 
 ---
 
-# Takeaways
+# Games: Poneglyph
 
-<div class="grid grid-cols-2 gap-4">
-  <div class="card"><div class="kicker">01</div>Build something around a thing you love</div>
-  <div class="card"><div class="kicker">02</div>Validate at the boundaries (Pydantic)</div>
-  <div class="card"><div class="kicker">03</div>Fail loudly</div>
-  <div class="card"><div class="kicker">04</div>Boring tools (DuckDB, uv, make) are good tools</div>
-  <div class="card col-span-2 text-center"><div class="kicker">05</div>Domain knowledge shapes the data model</div>
+<div class="grid grid-cols-[3fr_1fr] gap-6 items-center">
+<div class="browser h-[400px]">
+  <div class="browser-bar"><i /><i /><i /><span>onepieceofdata.com/games/poneglyph</span></div>
+  <iframe src="https://onepieceofdata.com/games/poneglyph" class="w-full border-0" />
+</div>
+<div class="text-base">
+
+- A daily crossword of character names
+- Letters scrambled: swap tiles to restore it
+- Limited swaps
+- Word pool from the character table
+
+</div>
+</div>
+
+---
+
+# Content: reels & carousels
+
+<div class="browser h-[400px]">
+  <div class="browser-bar"><i /><i /><i /><span>viz.onepieceofdata.com</span></div>
+  <iframe src="https://viz.onepieceofdata.com/" class="w-full border-0" />
+</div>
+
+---
+
+# Takeaways <span class="text-[var(--red)] text-2xl align-middle">(fafifu was wes wos)</span>
+
+<div class="grid grid-cols-[2fr_3fr] gap-x-4 gap-y-4 pt-2">
+  <div class="card !p-4 font-semibold text-[var(--navy)] flex items-center gap-3"><span class="kicker">01</span>Build something around a thing you love</div>
+  <div class="card !p-4 text-base !bg-[#fcefc4] flex items-center"><div>2020 → today: a BeautifulSoup script became a weekly pipeline and a website. Still fun after 6 years.</div></div>
+  <div class="card !p-4 font-semibold text-[var(--navy)] flex items-center gap-3"><span class="kicker">02</span>Fail loudly</div>
+  <div class="card !p-4 text-base !bg-[#fcefc4] flex items-center"><div><code>except: continue</code> reported ✅ success while 11 chapters vanished. Last Tuesday.</div></div>
+  <div class="card !p-4 font-semibold text-[var(--navy)] flex items-center gap-3"><span class="kicker">03</span>Domain knowledge shapes the data model</div>
+  <div class="card !p-4 text-base !bg-[#fcefc4] flex items-center"><div>Only a fan knows <strong>Sogeking is Usopp</strong>: 185 aliases no library would guess.</div></div>
 </div>
 
 ---

@@ -74,6 +74,7 @@
   color: var(--navy);
   padding: 0.1em 0.35em;
   border-radius: 0.3em;
+  font-variant-ligatures: none;
 }
 
 /* code blocks */
