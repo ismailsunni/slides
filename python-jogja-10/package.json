@@ -8,6 +8,7 @@
     "export": "slidev export"
   },
   "devDependencies": {
+    "@iconify-json/ri": "^1.2.10",
     "@slidev/cli": "^53.2.1",
     "@slidev/theme-default": "^0.25.0",
     "playwright-chromium": "^1.65.2"

@@ -33,16 +33,15 @@ fonts:
 <div>
 
 - **Ismail Sunni**
-- Software engineer @ Camptocamp
-- Open source geospatial (QGIS, Swiss Geo Admin)
-- One Piece fan since forever
-- @ismailsunni
+- *Macul* @ [Camptocamp](https://camptocamp.com), Germany
+- Open source geospatial contributor
+- Python Jogja · QGIS ID
+- Presenter kuis
+- <carbon-logo-github class="inline-block align-[-0.15em]" /> <ri-twitter-x-fill class="inline-block align-[-0.15em]" /> @ismailsunni
+- <carbon-earth class="inline-block align-[-0.15em]" /> [ismailsunni.id](https://ismailsunni.id)
 
 </div>
-<div class="card text-center py-10">
-  <div class="text-8xl">🏴‍☠️</div>
-  <div class="kicker pt-4">Pythonista · Pirate</div>
-</div>
+<img src="/images/me.jpg" class="w-64 h-64 mx-auto rounded-full object-cover border-6 border-white shadow-xl" />
 </div>
 
 ---
