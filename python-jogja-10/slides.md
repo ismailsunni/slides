@@ -48,13 +48,33 @@ fonts:
 
 # What is One Piece?
 
+<div class="relative h-[400px]">
+  <div v-click.hide="2" class="absolute inset-0 flex justify-center">
+    <div class="relative">
+      <img src="/images/one-peace.jpg" class="h-[380px] rounded-xl shadow-xl" />
+      <div v-click="1" class="absolute inset-0 flex items-center justify-center">
+        <div class="stamp">NO</div>
+      </div>
+    </div>
+  </div>
+  <div v-click="2" class="absolute inset-0 flex items-center justify-center">
+    <img v-for="(v, i) in [92, 100, 104, 108, 111, 115]" :key="v" :src="`/images/covers/o${v}.jpg`"
+      class="h-[280px] rounded-lg shadow-xl border-4 border-white -mx-6"
+      :style="{ transform: `rotate(${(i - 2.5) * 6}deg) translateY(${Math.abs(i - 2.5) * 14}px)`, zIndex: i }" />
+  </div>
+</div>
+
+---
+
+# One Piece in numbers
+
 <div class="grid grid-cols-3 gap-5 pt-2 text-center">
   <div class="card"><div class="stat">1997</div><div class="pt-2 opacity-70">first chapter, still running</div></div>
-  <div class="card"><div class="stat">1,200</div><div class="pt-2 opacity-70">chapters</div></div>
+  <div class="card"><div class="stat">1,200+</div><div class="pt-2 opacity-70">chapters</div></div>
   <div class="card"><div class="stat">116</div><div class="pt-2 opacity-70">volumes</div></div>
-  <div class="card"><div class="stat text-[var(--ocean)]">1,469</div><div class="pt-2 opacity-70">characters</div></div>
-  <div class="card"><div class="stat text-[var(--ocean)]">27,071</div><div class="pt-2 opacity-70">character appearances</div></div>
-  <div class="card"><div class="stat text-[var(--red)]">1</div><div class="pt-2 opacity-70">One Piece</div></div>
+  <div class="card"><div class="stat text-[var(--ocean)]">1,500+</div><div class="pt-2 opacity-70">characters</div></div>
+  <div class="card"><div class="stat text-[var(--ocean)]">600M+</div><div class="pt-2 opacity-70">copies sold</div></div>
+  <div class="card"><div class="stat text-[var(--red)]">?</div><div class="pt-2 opacity-70">One Piece</div></div>
 </div>
 
 <div class="pt-8 text-center">
@@ -63,6 +83,8 @@ Luffy wants to become <strong>King of the Pirates</strong> by finding the treasu
 
 <!--
 30-second plot. The point for non-fans: huge, long, LOTS of characters → a data problem.
+
+1,500+ characters: based on the 2026 popularity poll.
 -->
 
 ---

@@ -228,3 +228,16 @@
   border: none;
   color: inherit;
 }
+
+.stamp {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 800;
+  font-size: 9rem;
+  line-height: 1;
+  color: var(--red);
+  border: 12px solid var(--red);
+  border-radius: 1.5rem;
+  padding: 0.5rem 2.5rem;
+  background: rgb(251 246 234 / 0.85);
+  transform: rotate(-14deg);
+}
