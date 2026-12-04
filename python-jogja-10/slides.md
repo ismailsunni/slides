@@ -14,7 +14,7 @@ fonts:
 ---
 
 <div class="-mt-16">
-<img src="/header.png" class="mx-auto w-[70%]" />
+<img :src="$img('header.png')" class="mx-auto w-[70%]" />
 
 <div class="text-2xl pt-6 text-[var(--navy)]">From a BeautifulSoup script to a weekly Python pipeline</div>
 
@@ -41,7 +41,7 @@ fonts:
 - <carbon-earth class="inline-block align-[-0.15em]" /> [ismailsunni.id](https://ismailsunni.id)
 
 </div>
-<img src="/images/me.jpg" class="w-64 h-64 mx-auto rounded-full object-cover border-6 border-white shadow-xl" />
+<img :src="$img('images/me.jpg')" class="w-64 h-64 mx-auto rounded-full object-cover border-6 border-white shadow-xl" />
 </div>
 
 ---
@@ -51,14 +51,14 @@ fonts:
 <div class="relative h-[400px]">
   <div v-click.hide="2" class="absolute inset-0 flex justify-center">
     <div class="relative">
-      <img src="/images/one-peace.jpg" class="h-[380px] rounded-xl shadow-xl" />
+      <img :src="$img('images/one-peace.jpg')" class="h-[380px] rounded-xl shadow-xl" />
       <div v-click="1" class="absolute inset-0 flex items-center justify-center">
         <div class="stamp">NO</div>
       </div>
     </div>
   </div>
   <div v-click="2" class="absolute inset-0 flex items-center justify-center">
-    <img v-for="(v, i) in [92, 100, 104, 108, 111, 115]" :key="v" :src="`/images/covers/o${v}.jpg`"
+    <img v-for="(v, i) in [92, 100, 104, 108, 111, 115]" :key="v" :src="$img(`images/covers/o${v}.jpg`)"
       class="h-[280px] rounded-lg shadow-xl border-4 border-white -mx-6"
       :style="{ transform: `rotate(${(i - 2.5) * 6}deg) translateY(${Math.abs(i - 2.5) * 14}px)`, zIndex: i }" />
   </div>
@@ -94,8 +94,8 @@ class: '!p-0 bg-[var(--navy)]!'
 
 <div class="grid grid-cols-[1fr_15rem] h-full">
   <div class="relative h-full overflow-hidden">
-    <img src="/images/chapter-863.jpg" class="absolute inset-0 h-full w-full object-cover" />
-    <img v-click="1" src="/images/all-characters-2026.jpg" class="absolute inset-0 h-full w-full object-contain bg-[var(--navy)]" />
+    <img :src="$img('images/chapter-863.jpg')" class="absolute inset-0 h-full w-full object-cover" />
+    <img v-click="1" :src="$img('images/all-characters-2026.jpg')" class="absolute inset-0 h-full w-full object-contain bg-[var(--navy)]" />
   </div>
   <div class="flex flex-col justify-center gap-6 px-6 text-[var(--paper)]">
     <div>
@@ -145,14 +145,14 @@ No survey ranks the reasons. Reasons collected from:
 <div>
   <div class="kicker mb-2">🏴‍☠️ A protest flag, 2025</div>
   <div class="grid grid-cols-2 gap-3">
-    <figure class="photo"><img src="/images/impact/flag-indonesia.jpg" class="object-[65%_0%]" /><figcaption>🇮🇩 Pati, Indonesia</figcaption></figure>
-    <figure class="photo"><img src="/images/impact/flag-philippines.jpg" /><figcaption>🇵🇭 Manila, Philippines</figcaption></figure>
+    <figure class="photo"><img :src="$img('images/impact/flag-indonesia.jpg')" class="object-[65%_0%]" /><figcaption>🇮🇩 Pati, Indonesia</figcaption></figure>
+    <figure class="photo"><img :src="$img('images/impact/flag-philippines.jpg')" /><figcaption>🇵🇭 Manila, Philippines</figcaption></figure>
   </div>
   <div class="text-xs pt-2 opacity-70">Also 🇳🇵 Nepal · 🇲🇬 Madagascar · 🇲🇦 Morocco · 🇵🇪 Peru</div>
 </div>
 <div>
   <div class="kicker mb-2">🏅 Luffy's "Gear Second" at the Olympics</div>
-  <figure class="photo photo-wide"><img src="/images/impact/tentoglou-gear-2.jpg" /><figcaption>🇬🇷 Miltiadis Tentoglou, before winning long jump gold, Tokyo 2020</figcaption></figure>
+  <figure class="photo photo-wide"><img :src="$img('images/impact/tentoglou-gear-2.jpg')" /><figcaption>🇬🇷 Miltiadis Tentoglou, before winning long jump gold, Tokyo 2020</figcaption></figure>
   <div class="text-xs pt-2 opacity-70">Also 🇮🇹 Massimo Stano (Gear Third) · 🇺🇸 Payton Otterdahl (Gear Fourth)</div>
 </div>
 </div>
@@ -204,7 +204,7 @@ The answers are in the <strong>One Piece Fandom Wiki</strong>, spread across tho
 <div class="grid grid-cols-[2fr_3fr] gap-8">
 <div class="browser h-[400px]">
   <div class="browser-bar"><i /><i /><i /><span>onepiece.fandom.com</span></div>
-  <div class="overflow-y-auto flex-1"><img src="/images/wiki-luffy-infobox.png" class="w-full" /></div>
+  <div class="overflow-y-auto flex-1"><img :src="$img('images/wiki-luffy-infobox.png')" class="w-full" /></div>
 </div>
 <div>
 
@@ -282,7 +282,7 @@ Every question on the previous slides becomes a SQL query.
 </div>
 <div v-click="1" class="self-end pb-4 text-2xl font-bold text-[var(--red)]">Even Luffy uses it <span class="text-4xl">⟶</span></div>
 </div>
-<img v-click="1" src="/images/luffy-python.jpg" class="h-[370px] w-full object-cover object-[50%_50%] rounded-lg shadow-lg" />
+<img v-click="1" :src="$img('images/luffy-python.jpg')" class="h-[370px] w-full object-cover object-[50%_50%] rounded-lg shadow-lg" />
 </div>
 
 <!--
@@ -318,8 +318,8 @@ Luffy (Gear Fourth, vs Katakuri) shouting "After him, Python!!": his snake-man f
   <g fill="white" stroke="#12324f" stroke-opacity=".15">
     <rect x="66" y="-14" width="248" height="188" rx="6" /><rect x="476" y="-14" width="248" height="188" rx="6" />
   </g>
-  <image href="/images/pycon-id-bandung-sm.jpg" x="70" y="-10" width="240" height="180" preserveAspectRatio="xMidYMid slice" />
-  <image href="/images/going-ohara-sm.jpg" x="480" y="-10" width="240" height="180" preserveAspectRatio="xMidYMid slice" />
+  <image :href="$img('images/pycon-id-bandung-sm.jpg')" x="70" y="-10" width="240" height="180" preserveAspectRatio="xMidYMid slice" />
+  <image :href="$img('images/going-ohara-sm.jpg')" x="480" y="-10" width="240" height="180" preserveAspectRatio="xMidYMid slice" />
   <g fill="none" stroke-width="2" stroke-linecap="round">
     <g stroke="#12324f" stroke-opacity=".55" marker-end="url(#arr)">
       <path d="M48 230 Q30 250 40 268" />
@@ -602,7 +602,7 @@ layout: section
 <strong>185</strong> aliases + <strong>32</strong> poll overrides, kept as JSON. Only a fan knows that…
 <div class="flex justify-center gap-8 pt-3">
   <div v-for="[img, a, b] in [['usopp', 'Sogeking', 'Usopp'], ['denjiro', 'Kyoshiro', 'Denjiro'], ['law', 'Trafalgar Law', 'Trafalgar D. Water Law']]" :key="img" class="flex items-center gap-3 text-left">
-    <img :src="`/images/faces/${img}.png`" class="w-16 h-16 rounded-full object-cover bg-white shadow" />
+    <img :src="$img(`images/faces/${img}.png`)" class="w-16 h-16 rounded-full object-cover bg-white shadow" />
     <div class="leading-tight"><span class="opacity-70">{{ a }} is</span><br><strong>{{ b }}</strong></div>
   </div>
 </div>
