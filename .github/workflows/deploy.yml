@@ -53,6 +53,13 @@ jobs:
             fi
           done
 
+      - name: Build Slidev deck
+        run: |
+          rm -rf _site/python-jogja-10
+          cd python-jogja-10
+          npm ci
+          npm run build -- --out ../_site/python-jogja-10
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
