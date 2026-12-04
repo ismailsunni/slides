@@ -89,25 +89,116 @@ Luffy wants to become <strong>King of the Pirates</strong> by finding the treasu
 
 ---
 
+# Why do people love it?
+
+<div class="grid grid-cols-3 gap-5 pt-2">
+  <div class="card"><div class="text-4xl">🏴‍☠️</div><div class="kicker pt-2">Nakama</div>Friendship and loyalty to the crew</div>
+  <div class="card"><div class="text-4xl">🧑‍🤝‍🧑</div><div class="kicker pt-2">Characters</div>Every character has a detailed backstory</div>
+  <div class="card"><div class="text-4xl">🧩</div><div class="kicker pt-2">Foreshadowing</div>Hints planted years before the payoff</div>
+  <div class="card"><div class="text-4xl">🗺️</div><div class="kicker pt-2">World building</div>Islands, history, and Devil Fruits</div>
+  <div class="card"><div class="text-4xl">😭</div><div class="kicker pt-2">Emotion</div>Scenes that make grown-ups cry</div>
+  <div class="card"><div class="text-4xl">🌟</div><div class="kicker pt-2">Dreams</div>"I'm gonna be King of the Pirates!"</div>
+</div>
+
+<!--
+No survey ranks the reasons. Reasons collected from:
+- Mynavi Gakumado university student survey, Nov 2023 (500 students): backstories, unpredictable story, foreshadowing payoff (伏線回収), friendship (仲間の友情), emotional scenes.
+- Sangyo Noritsu University 10,000-person survey, 2012 (Prof. Onoda): Devil Fruits amplify the characters' appeal and keep readers curious.
+- Mynavi quote ranking, 2022: 「海賊王におれはなる!!!!」 is the No. 1 most memorable quote (19.8%).
+-->
+
+
+---
+
+# More than a manga
+
+<div class="grid grid-cols-[2fr_3fr] gap-6">
+<div>
+  <div class="kicker mb-2">🏴‍☠️ A protest flag, 2025</div>
+  <div class="grid grid-cols-2 gap-3">
+    <figure class="photo"><img src="/images/impact/flag-indonesia.jpg" class="object-[65%_0%]" /><figcaption>🇮🇩 Pati, Indonesia</figcaption></figure>
+    <figure class="photo"><img src="/images/impact/flag-philippines.jpg" /><figcaption>🇵🇭 Manila, Philippines</figcaption></figure>
+  </div>
+  <div class="text-xs pt-2 opacity-70">Also 🇳🇵 Nepal · 🇲🇬 Madagascar · 🇲🇦 Morocco · 🇵🇪 Peru</div>
+</div>
+<div>
+  <div class="kicker mb-2">🏅 Luffy's "Gear Second" at the Olympics</div>
+  <figure class="photo photo-wide"><img src="/images/impact/tentoglou-gear-2.jpg" /><figcaption>🇬🇷 Miltiadis Tentoglou, before winning long jump gold, Tokyo 2020</figcaption></figure>
+  <div class="text-xs pt-2 opacity-70">Also 🇮🇹 Massimo Stano (Gear Third) · 🇺🇸 Payton Otterdahl (Gear Fourth)</div>
+</div>
+</div>
+
+<div class="absolute bottom-9 left-14 text-[0.55rem] opacity-50">
+Flag photos: Wikimedia Commons · Wartakepri (CC BY 3.0) · Cyberneticboylol (CC BY-SA 4.0)
+</div>
+
+<!--
+Flag: first seen at the August 2025 Indonesian protests (before Independence Day), then Nepal (Sept), Madagascar, Morocco, Peru, Philippines. Symbol: fighting a corrupt World Government, freedom.
+Sources: NPR 2025-10-05, Fortune 2025-09-24, Wikipedia "Straw Hat Pirates insurgence".
+Poses: Tentoglou did Gear Second before winning gold; Stano did a Gear Third-style pose; Otterdahl did Gear Fourth in Paris and Franky's "SUPER" in Tokyo. The official One Piece account congratulated them.
+-->
+
+---
+
 # Why?
 
 <div class="kicker">Fan questions that a re-read can't answer</div>
 
-<div class="grid grid-cols-2 gap-4 pt-4">
-  <div class="card">📏 Are arcs getting longer?</div>
-  <div class="card">👀 Who appears the most?</div>
-  <div class="card">👻 Who disappeared the longest?</div>
-  <div class="card">😭 When will it end?</div>
+<div class="grid grid-cols-3 gap-3 pt-3 text-base">
+  <div class="card !py-2.5">📏 Are arcs getting longer?</div>
+  <div class="card !py-2.5">🧠 How complex is the story?</div>
+  <div class="card !py-2.5">📅 What is the release pattern?</div>
+  <div class="card !py-2.5">👀 Who appears the most?</div>
+  <div class="card !py-2.5">🔁 Who keeps coming back?</div>
+  <div class="card !py-2.5">👻 Who vanished the longest?</div>
+  <div class="card !py-2.5">💰 How are bounties spread?</div>
+  <div class="card !py-2.5">🌍 Which region is strongest?</div>
+  <div class="card !py-2.5">🩸 Does blood type matter?</div>
+  <div class="card !py-2.5">⚔️ Who is stronger, A or B?</div>
+  <div class="card !py-2.5">📈 How do appearances look?</div>
+  <div class="card !py-2.5">😭 When will it end?</div>
 </div>
 
 <v-click>
 
-<div class="pt-8 text-center text-xl">
+<div class="pt-6 text-center text-lg">
 The answers are in the <strong>One Piece Fandom Wiki</strong>, spread across thousands of messy pages.<br>
 <span class="inline-block pt-3 text-2xl font-bold text-[var(--red)]">→ So I reached for Python.</span>
 </div>
 
 </v-click>
+
+---
+
+# The source: One Piece Wiki
+
+<div class="grid grid-cols-[2fr_3fr] gap-8">
+<div class="browser h-[400px]">
+  <div class="browser-bar"><i /><i /><i /><span>onepiece.fandom.com</span></div>
+  <div class="overflow-y-auto flex-1"><img src="/images/wiki-luffy-infobox.png" class="w-full" /></div>
+</div>
+<div>
+
+<div class="grid grid-cols-2 gap-3 text-center">
+  <div class="card !p-3"><div class="stat !text-3xl">8,173</div><div class="text-sm opacity-70">articles</div></div>
+  <div class="card !p-3"><div class="stat !text-3xl">2.1M</div><div class="text-sm opacity-70">edits</div></div>
+</div>
+
+<div class="pt-4">
+
+- Written by fans, on MediaWiki (Fandom)
+- A page for every chapter, volume, character, arc
+- **Infobox** = semi-structured data
+- …with footnotes, "(former)", aliases, and typos
+
+</div>
+</div>
+</div>
+
+<!--
+Numbers from the wiki's MediaWiki API (siteinfo statistics), Dec 2026.
+Scroll the infobox on the left while talking.
+-->
 
 ---
 
