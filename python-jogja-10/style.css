@@ -16,15 +16,6 @@
   padding: 2.2rem 3.5rem;
 }
 
-/* straw hat band on content slides */
-.slidev-layout.default::before {
-  content: '';
-  position: absolute;
-  inset: 0 0 auto 0;
-  height: 10px;
-  background: linear-gradient(to bottom, var(--straw) 0 70%, var(--red) 70% 100%);
-}
-
 .slidev-layout h1 {
   font-family: 'Bricolage Grotesque', sans-serif;
   font-weight: 800;
