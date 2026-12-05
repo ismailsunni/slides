@@ -44,6 +44,11 @@ fonts:
 <img :src="$img('images/me.jpg')" class="w-64 h-64 mx-auto rounded-full object-cover border-6 border-white shadow-xl" />
 </div>
 
+
+<!--
+30 seconds. Macul at Camptocamp, QGIS, and yes, the kuis presenter.
+-->
+
 ---
 
 # What is One Piece?
@@ -64,13 +69,18 @@ fonts:
   </div>
 </div>
 
+
+<!--
+Click 1: "No, not One Peace." Click 2: the real covers. Ask who reads One Piece, show of hands.
+-->
+
 ---
 
 # One Piece in numbers
 
 <div class="grid grid-cols-3 gap-5 pt-2 text-center">
   <div class="card"><div class="stat">1997</div><div class="pt-2 opacity-70">first chapter, still running</div></div>
-  <div class="card"><div class="stat">1,200+</div><div class="pt-2 opacity-70">chapters</div></div>
+  <div class="card"><div class="stat">1,200</div><div class="pt-2 opacity-70">chapters</div></div>
   <div class="card"><div class="stat">116</div><div class="pt-2 opacity-70">volumes</div></div>
   <div class="card"><div class="stat text-[var(--ocean)]">1,500+</div><div class="pt-2 opacity-70">characters</div></div>
   <div class="card"><div class="stat text-[var(--ocean)]">600M+</div><div class="pt-2 opacity-70">copies sold</div></div>
@@ -196,6 +206,11 @@ The answers are in the <strong>One Piece Fandom Wiki</strong>, spread across tho
 </div>
 
 </v-click>
+
+
+<!--
+These are real fan debates. A re-read cannot answer them; data can. Click: "So I reached for Python."
+-->
 
 ---
 
@@ -380,6 +395,11 @@ A script on my laptop → <strong class="text-[var(--red)]!">a pipeline that run
 
 </v-click>
 
+
+<!--
+2023 at PyCon ID Bandung: notebooks, multiprocessing, and "ya sudahlah". Click: the turning point.
+-->
+
 ---
 
 # Architecture
@@ -448,6 +468,11 @@ Validation came from the missing-chapters war story (later).
   <ClaudeSpinner />
 </div>
 
+
+<!--
+One line per row, do not read the table. Click: the spinner. "Yes, Claude helped write a lot of this."
+-->
+
 ---
 layout: section
 ---
@@ -468,7 +493,7 @@ layout: section
     stop=stop_after_attempt(3),
     wait=wait_exponential(multiplier=1, min=2, max=10),
     retry=retry_if_exception_type(
-        (urllib3.exceptions.HTTPError, Exception)
+        (urllib3.exceptions.HTTPError, Exception)  # 🙈
     ),
 )
 def _make_request(self, params: dict) -> dict:
@@ -486,6 +511,11 @@ def _make_request(self, params: dict) -> dict:
 
 </div>
 </div>
+
+
+<!--
+Cloudflare blocked the old scraper; the official API is allowed and stable. The 🙈: catching Exception makes the HTTPError redundant. I know.
+-->
 
 ---
 
@@ -522,6 +552,11 @@ class ChapterModel(BaseModel):
 </div>
 </div>
 
+
+<!--
+Bad data fails at the boundary, before it reaches a chart.
+-->
+
 ---
 
 <div class="kicker">Decision 3 · DuckDB → Supabase</div>
@@ -533,7 +568,7 @@ class ChapterModel(BaseModel):
 ```sql
 -- Who appears the most?
 SELECT character, count(*) AS chapters
-FROM coc  -- character of chapter: 27,071 rows
+FROM coc  -- character of chapter: 27,098 rows
 GROUP BY character
 ORDER BY chapters DESC
 LIMIT 5;
@@ -547,6 +582,11 @@ LIMIT 5;
 
 </div>
 </div>
+
+
+<!--
+One file, no server. The weekly run restores the last snapshot from a GitHub release.
+-->
 
 ---
 layout: section
@@ -638,6 +678,11 @@ data/poll_overrides.json: 32 poll names that fuzzy matching couldn't resolve. Go
 </div>
 </div>
 
+
+<!--
+Buggy: when the data is too messy, hardcode it. Jango: same field holds his Marine rating and old pirate bounty. Baskerville: three heads, three blood types.
+-->
+
 ---
 
 # Data the wiki never states
@@ -652,6 +697,11 @@ data/poll_overrides.json: 32 poll names that fuzzy matching couldn't resolve. Go
 <div class="pt-8 text-center">
 <strong>14 post-processing steps</strong>, each one a <code>make</code> target with a <code>--dry-run</code>.
 </div>
+
+
+<!--
+Quick. The wiki never says "first appearance" or "importance"; we compute it.
+-->
 
 ---
 
@@ -681,7 +731,7 @@ data/poll_overrides.json: 32 poll names that fuzzy matching couldn't resolve. Go
 </div>
 
 <div v-click class="pt-6 text-center text-lg">
-"How many chapters is Luffy in?" An LLM <em>estimates</em>. SQL <em>counts</em>: <strong>1,021 of 1,200</strong>.
+"How many chapters is Luffy in?" An LLM <em>estimates</em>. SQL <em>counts</em>: <strong>1,022 of 1,200</strong>.
 </div>
 
 <div v-click class="pt-5 flex justify-center">
@@ -724,6 +774,11 @@ layout: section
 
 </div>
 
+
+<!--
+Every Monday 22:00 WIB. New chapter, new run. The pipeline is never done.
+-->
+
 ---
 
 # War story: the missing 11 chapters
@@ -741,30 +796,51 @@ layout: section
 
 </v-clicks>
 
+
+<!--
+Tell it like a detective story, one click per clue. Pause on the last one: it still said success.
+-->
+
 ---
 
 # Lesson: fail loudly
 
-<div class="grid grid-cols-[3fr_2fr] gap-8 items-center">
+<div class="grid grid-cols-2 gap-5">
+<div>
+<div class="kicker pb-1">Before</div>
 
 ```python
-# simplified, before
-for chapter in chapters:
+for ch in chapters:
     try:
-        insert(chapter)
+        insert(ch)
     except Exception as e:
-        logger.error(f"Failed: {chapter}: {e}")
-        continue  # 🙈
+        log.error(f"{ch}: {e}")
+        continue  # 🙈 still "success"
 ```
 
-<div>
+</div>
+<div v-click>
+<div class="kicker pb-1">After · validate_scrape.py, simplified</div>
 
-- A partial database must **never** be synced
-- Check counts before syncing: chapters must not go down
-- Logs nobody reads are not monitoring
+```python
+missing = set(range(1, last + 1)) - seen
+if missing:
+    errors.append(f"{len(missing)} missing")
+if new < old * 0.98:
+    errors.append(f"{name} shrank")
+if errors:
+    sys.exit(1)  # 🚨 no sync
+```
 
 </div>
 </div>
+
+<div class="pt-5 text-center text-lg">A partial database is <strong>never</strong> synced. Logs nobody reads are not monitoring.</div>
+
+<!--
+The fix runs before release and sync: every chapter 1..latest must exist, and no data file may shrink more than 2% vs the last commit.
+Pydantic Q&A: `characters: list[str] = []` is safe, Pydantic copies defaults per instance.
+-->
 
 ---
 layout: section
@@ -788,41 +864,51 @@ Characters, devil fruits, affiliations, arcs, chapters, analytics, games.
 
 ---
 
+<div class="kicker">🧠 How complex is the story?</div>
+
 # Cast keeps growing
 
-<div class="browser h-[400px]">
+<div class="browser h-[370px]">
   <iframe src="https://onepieceofdata.com/embed/insights/cast-complexity" class="w-full border-0" />
 </div>
 
 ---
 
+<div class="kicker">📏 Are arcs getting longer?</div>
+
 # Arcs are getting longer
 
-<div class="browser h-[400px]">
+<div class="browser h-[370px]">
   <iframe src="https://onepieceofdata.com/embed/insights/saga-pacing" class="w-full border-0" />
 </div>
 
 ---
 
+<div class="kicker">🔁 Who keeps coming back?</div>
+
 # One-arc wonders
 
-<div class="browser h-[400px]">
+<div class="browser h-[370px]">
   <iframe src="https://onepieceofdata.com/embed/insights/wonders-distribution" class="w-full border-0" />
 </div>
 
 ---
 
+<div class="kicker">💰 How are bounties spread?</div>
+
 # Bounties are not linear
 
-<div class="browser h-[400px]">
+<div class="browser h-[370px]">
   <iframe src="https://onepieceofdata.com/embed/insights/bounty-jumps" class="w-full border-0" />
 </div>
 
 ---
 
+<div class="kicker">👻 Who vanished the longest?</div>
+
 # Longest disappearances
 
-<div class="browser h-[400px]">
+<div class="browser h-[370px]">
   <iframe src="https://onepieceofdata.com/embed/insights/gap-analysis" class="w-full border-0" />
 </div>
 
@@ -940,6 +1026,11 @@ Full version: the onepieceofdata Instagram carousel.
 </div>
 </div>
 
+
+<!--
+"And since we have the data… games." Daily puzzle from the character table.
+-->
+
 ---
 
 # Content: reels & carousels
@@ -948,6 +1039,11 @@ Full version: the onepieceofdata Instagram carousel.
   <div class="browser-bar"><i /><i /><i /><span>viz.onepieceofdata.com</span></div>
   <iframe src="https://viz.onepieceofdata.com/" class="w-full border-0" />
 </div>
+
+
+<!--
+The same dataset feeds Instagram reels and carousels. Every number from the DB.
+-->
 
 ---
 
@@ -962,6 +1058,11 @@ Full version: the onepieceofdata Instagram carousel.
   <div class="card !p-4 text-base !bg-[#fcefc4] flex items-center"><div>Only a fan knows <strong>Sogeking is Usopp</strong>: 185 aliases no library would guess.</div></div>
 </div>
 
+
+<!--
+Point back to each scene: the journey, last Tuesday, Sogeking.
+-->
+
 ---
 layout: center
 class: end-slide text-center
@@ -969,6 +1070,15 @@ class: end-slide text-center
 
 # Python is fun, indeed
 
-<div class="text-2xl pt-2">onepieceofdata.com</div>
+<div class="flex items-center justify-center gap-8 pt-4">
+  <img :src="$img('images/qr-onepieceofdata.png')" class="w-36 h-36 rounded-lg bg-white p-2" />
+  <div class="text-left">
+    <div class="text-2xl">onepieceofdata.com</div>
+    <div class="pt-4 opacity-80">Thank you! · @ismailsunni</div>
+  </div>
+</div>
 
-<div class="pt-8 opacity-80">Thank you! · @ismailsunni</div>
+<!--
+Callback to the 2023 talk. Scan the QR. Then Q&A: "Why not scrape with AI?", hosting cost, is the data open, can I contribute.
+-->
+
