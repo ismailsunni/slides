@@ -284,6 +284,23 @@ Every question on the previous slides becomes a SQL query.
 
 ---
 
+<div class="kicker">The idea, live</div>
+
+# Every character in one table
+
+<div class="browser">
+  <div class="browser-bar"><i /><i /><i /><span>onepieceofdata.com/characters</span></div>
+  <div class="overflow-hidden" style="width:868px;height:350px">
+    <iframe src="https://onepieceofdata.com/characters" class="border-0" style="width:1290px;height:1000px;transform:scale(0.673) translateY(-235px);transform-origin:0 0" />
+  </div>
+</div>
+
+<!--
+The idea from the previous slide, live: 1,500+ characters with region, status, appearances, sagas, covers, first/last chapter, bounty, age. Sortable, filterable, searchable.
+-->
+
+---
+
 # Why Python, initially?
 
 <div class="kicker -mt-3 mb-4">2020: I just wanted to scrape a wiki</div>
@@ -955,6 +972,41 @@ Full version: the onepieceofdata Instagram carousel.
 <!--
 "And since we have the data… games." Every game reads the character and chapter tables. Poneglyph, Mystery Character and Chop-Chop are daily.
 Screenshot: today's Poneglyph (East Blue). Invite people to scan and try it during the break.
+-->
+
+---
+
+# And there's more on the site
+
+<div class="text-base pb-3 -mt-2"><strong class="text-[var(--red)]">35 charts</strong> and <strong class="text-[var(--red)]">7 interactive tools</strong>, all from the same DuckDB file</div>
+
+<div class="grid grid-cols-5 gap-2.5">
+  <div class="card !p-3">
+    <div class="kicker !text-[0.7rem] pb-1">💰 Bounty & power</div>
+    <div class="flex flex-col gap-0.5 text-xs"><div>Top 10 highest bounties</div><div>Bounty distribution by power tier</div><div>Bounty jumps</div><div>Bounty vs appearance count</div><div>Age vs bounty</div><div>Bounty by region</div><div>Bounty tier by blood type</div></div>
+  </div>
+  <div class="card !p-3">
+    <div class="kicker !text-[0.7rem] pb-1">👀 Appearances</div>
+    <div class="flex flex-col gap-0.5 text-xs"><div>Longest disappearances</div><div>One-arc wonders vs recurring cast</div><div>Most consistent presence</div><div>Appearance concentration</div><div>Main character moments</div><div>Top characters per arc / saga</div></div>
+  </div>
+  <div class="card !p-3">
+    <div class="kicker !text-[0.7rem] pb-1">📖 Story & publication</div>
+    <div class="flex flex-col gap-0.5 text-xs"><div>Saga pacing comparison</div><div>Cast complexity over time</div><div>New vs returning per arc / saga</div><div>Cumulative character debuts</div><div>Yearly publication statistics</div><div>Interactive story timeline</div></div>
+  </div>
+  <div class="card !p-3">
+    <div class="kicker !text-[0.7rem] pb-1">🌍 World & covers</div>
+    <div class="flex flex-col gap-0.5 text-xs"><div>Origin region distribution</div><div>Blood type distribution</div><div>Age distribution by status</div><div>Largest crews & organizations</div><div>Crew loyalty vs turnover</div><div>Cover stars · covers vs story</div></div>
+  </div>
+  <div class="card !p-3">
+    <div class="kicker !text-[0.7rem] pb-1">🧭 Interactive tools</div>
+    <div class="flex flex-col gap-0.5 text-xs"><div>Character network</div><div>Story graph</div><div>Character timeline</div><div>Character compare</div><div>Appearance race</div><div>Chapter release predictor</div><div>Word clouds</div></div>
+  </div>
+</div>
+
+<div class="pt-4 text-center text-sm opacity-80">onepieceofdata.com/analytics · plus a data quality page that admits what's missing</div>
+
+<!--
+Don't read the list. Point at a few: story graph, character network, release predictor. "Everything I wondered about, one chart each."
 -->
 
 ---
