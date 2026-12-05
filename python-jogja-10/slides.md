@@ -961,20 +961,24 @@ Screenshot: today's Poneglyph (East Blue). Invite people to scan and try it duri
 
 # Content: reels & carousels
 
-<div class="grid grid-cols-[3fr_1fr] gap-6 items-center">
-<div class="browser h-[400px]">
+<div class="flex items-center justify-between gap-4">
+<div class="browser">
   <div class="browser-bar"><i /><i /><i /><span>viz.onepieceofdata.com</span></div>
-  <iframe src="https://viz.onepieceofdata.com/" class="w-full border-0" />
+  <div class="overflow-hidden" style="width:640px;height:380px">
+    <iframe src="https://viz.onepieceofdata.com/#TopBounties" class="border-0" style="width:1280px;height:760px;transform:scale(0.5);transform-origin:0 0" />
+  </div>
 </div>
-<div class="text-center">
-  <img :src="$img('images/qr-instagram.png')" class="w-40 mx-auto rounded-lg shadow" />
-  <div class="pt-2 text-lg font-bold">@onepieceofdata</div>
-  <div class="text-sm opacity-70">on Instagram</div>
+<div class="text-center w-[9rem]">
+  <img :src="$img('images/ig-avatar.png')" class="w-32 h-32 mx-auto rounded-full shadow" />
+  <div class="pt-2 text-base font-bold">@onepieceofdata</div>
+  <div class="text-xs opacity-70 pb-3">on Instagram</div>
+  <img :src="$img('images/qr-instagram.png')" class="w-32 mx-auto rounded-lg shadow" />
 </div>
 </div>
 
 <!--
-The same dataset feeds Instagram reels and carousels; every number comes from the DB. The ending analysis came from a carousel.
+The Studio (viz.onepieceofdata.com) builds every reel and carousel; every chart, ranking and number comes straight from the DuckDB data.
+Live page: click a reel to play it right on the slide. The ending analysis was a carousel too.
 -->
 
 ---
