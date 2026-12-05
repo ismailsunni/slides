@@ -35,8 +35,8 @@ fonts:
 - **Ismail Sunni**
 - *Macul* @ [Camptocamp](https://camptocamp.com), Germany
 - Open source geospatial contributor
-- Python Jogja · QGIS ID
-- Presenter kuis
+- Admin Telegram @ QGIS ID
+- Presenter kuis @ Python Jogja
 - <carbon-logo-github class="inline-block align-[-0.15em]" /> <ri-twitter-x-fill class="inline-block align-[-0.15em]" /> @ismailsunni
 - <carbon-earth class="inline-block align-[-0.15em]" /> [ismailsunni.id](https://ismailsunni.id)
 
@@ -195,7 +195,7 @@ Poses: Tentoglou did Gear Second before winning gold; Stano did a Gear Third-sty
   <div class="card !py-2.5">🩸 Does blood type matter?</div>
   <div class="card !py-2.5">⚔️ Who is stronger, A or B?</div>
   <div class="card !py-2.5">📈 How do appearances look?</div>
-  <div class="card !py-2.5">😭 When will it end?</div>
+  <div class="card !py-2.5 !px-3 whitespace-nowrap">🏴‍☠️ When will we find One Piece?</div>
 </div>
 
 <v-click>
@@ -361,43 +361,8 @@ Luffy (Gear Fourth, vs Katakuri) shouting "After him, Python!!": his snake-man f
 
 <!--
 Side projects come in bursts. The website repo has another ~500 commits since Nov 2025.
--->
-
----
-
-# Previously on One Piece of Data <span class="opacity-50">(2023)</span>
-
-<div class="grid grid-cols-2 gap-6 pt-2">
-<div class="card border-t-6 border-[var(--ocean)]">
-
-### 🗺️ The plan
-- BeautifulSoup
-- Scrape chapters and characters
-- Make charts in notebooks
-
-</div>
-<div class="card border-t-6 border-[var(--red)]">
-
-### 🌊 The reality
-- Slow → `multiprocessing` everything
-- Data is not consistent
-- Data is not complete
-- "Ya sudahlah…"
-
-</div>
-</div>
-
-<v-click>
-
-<div class="pt-8 text-center text-2xl">
-A script on my laptop → <strong class="text-[var(--red)]!">a pipeline that runs every week</strong>
-</div>
-
-</v-click>
-
-
-<!--
-2023 at PyCon ID Bandung: notebooks, multiprocessing, and "ya sudahlah". Click: the turning point.
+2023 at PyCon ID Bandung: plan was BeautifulSoup + notebooks; reality was slow, inconsistent, incomplete data ("ya sudahlah").
+Punchline: a script on my laptop → a pipeline that runs every week.
 -->
 
 ---
@@ -422,6 +387,7 @@ A script on my laptop → <strong class="text-[var(--red)]!">a pipeline that run
       <div class="box !py-1">🌐 Website</div>
       <div class="box !py-1">🎮 Games</div>
       <div class="box !py-1">📝 Content</div>
+      <div class="box !py-1">📦 DuckDB</div>
     </div>
   </div>
 </div>
@@ -448,6 +414,7 @@ A script on my laptop → <strong class="text-[var(--red)]!">a pipeline that run
 
 <!--
 Python does all the data work; the website only reads from Supabase.
+The DuckDB file is published every week as a GitHub release: github.com/ismailsunni/onepieceofdata/releases. Grab it and query it yourself.
 Validation came from the missing-chapters war story (later).
 -->
 
@@ -592,8 +559,21 @@ One file, no server. The weekly run restores the last snapshot from a GitHub rel
 layout: section
 ---
 
+<div class="grid grid-cols-[1fr_1.3fr] gap-10 items-center text-left">
+<div>
+
 # Messy data
 ## where being a fan matters
+
+</div>
+<img :src="$img('images/messi-mural.jpg')" class="rounded-xl shadow-2xl" />
+</div>
+
+<div class="absolute bottom-3 right-14 text-[0.55rem] opacity-50">TV BOY mural, Barcelona · photo: Aniol (CC BY-SA 4.0)</div>
+
+<!--
+Messi, messy. Sorry. (TV BOY's "Barcelona, I'll be back" mural.)
+-->
 
 ---
 
@@ -632,8 +612,8 @@ layout: section
     <div><code>DAEDALUS</code> → Daidalos</div>
     <div><code>CUB</code> → Kabu</div>
     <div><code>SPEED JIL</code> → Speed Jiru</div>
-    <div><code>KOMBU</code> → Konbu</div>
-    <div><code>Going Merry</code> → <em>not a character</em></div>
+    <div class="flex items-center gap-1.5"><code>MERRY</code> → <img :src="$img('images/faces/merry.png')" class="w-6 h-6 rounded-full" /> Merry, the butler</div>
+    <div class="flex items-center gap-1.5"><code>GOING MERRY</code> → <img :src="$img('images/faces/going-merry.png')" class="w-6 h-6 rounded-full" /> the ship 🚢</div>
   </div>
 </div>
 </div>
@@ -650,7 +630,7 @@ layout: section
 
 <!--
 data/character_aliases.json: 185 entries; `make merge-characters` moves appearances to the real character.
-data/poll_overrides.json: 32 poll names that fuzzy matching couldn't resolve. Going Merry got votes in the poll.
+data/poll_overrides.json: 32 poll names that fuzzy matching couldn't resolve. Going Merry (the ship) ranked #45 in the 2026 poll; Merry (Kaya's butler, the one who gave the ship) ranked #493. Same word, very different entities.
 -->
 
 ---
@@ -685,26 +665,6 @@ Buggy: when the data is too messy, hardcode it. Jango: same field holds his Mari
 
 ---
 
-# Data the wiki never states
-
-<div class="grid grid-cols-2 gap-5">
-  <div class="card"><div class="kicker">Structure</div>Arc ↔ saga ↔ chapter links, computed from chapter ranges</div>
-  <div class="card"><div class="kicker">Appearances</div>First and last appearance, longest gap, streaks</div>
-  <div class="card"><div class="kicker">Importance score</div>Weighted from appearances, covers, bounty, affiliation</div>
-  <div class="card"><div class="kicker">And more</div>Birth dates, devil fruits, haki, occupations, origin region…</div>
-</div>
-
-<div class="pt-8 text-center">
-<strong>14 post-processing steps</strong>, each one a <code>make</code> target with a <code>--dry-run</code>.
-</div>
-
-
-<!--
-Quick. The wiki never says "first appearance" or "importance"; we compute it.
--->
-
----
-
 # Why not just ask AI?
 
 <div class="grid grid-cols-2 gap-5 pt-1">
@@ -730,11 +690,13 @@ Quick. The wiki never says "first appearance" or "importance"; we compute it.
 </div>
 </div>
 
-<div v-click class="pt-6 text-center text-lg">
+<div class="pt-2 text-center text-sm opacity-80">🎤 More in the afternoon session: Sigit, <em>"Web Scraping di Era LLM dan Agentic AI"</em></div>
+
+<div v-click class="pt-3 text-center text-lg">
 "How many chapters is Luffy in?" An LLM <em>estimates</em>. SQL <em>counts</em>: <strong>1,022 of 1,200</strong>.
 </div>
 
-<div v-click class="pt-5 flex justify-center">
+<div v-click class="pt-3 flex justify-center">
   <div class="bg-[#d97757] text-white rounded-xl px-7 py-2 shadow-lg -rotate-1 text-center leading-tight">
     <div class="text-base">💸 But the <strong class="!text-white">Claude API</strong> is expensive. The story graph alone:</div>
     <div class="text-3xl font-bold pt-1">150+ USD ≈ one month of UMR Jogja</div>
@@ -755,32 +717,6 @@ layout: section
 
 ---
 
-# Challenge: a manga that never stops
-
-<div class="grid grid-cols-[1fr_auto_1fr_auto_1fr] items-center gap-x-3 gap-y-6 pt-2 text-base">
-  <div class="box">⏰ Monday 22:00 WIB<br><span class="text-xs opacity-70">retry on Tuesday</span></div><span>→</span>
-  <div class="box">new chapter on the wiki?<br><span class="text-xs opacity-70">check_new_chapter.py</span></div><span>→</span>
-  <div class="box py">make update-new-chapter</div>
-  <div class="col-start-5 text-center -my-5">↓</div>
-  <div class="box">rebuild site</div><span>←</span>
-  <div class="box">sync Supabase</div><span>←</span>
-  <div class="box">commit data + DB release</div>
-</div>
-
-<div class="pt-8">
-
-- New chapter every week → the pipeline is never "done"
-- The wiki changes under you: renames, edits, new infobox formats
-
-</div>
-
-
-<!--
-Every Monday 22:00 WIB. New chapter, new run. The pipeline is never done.
--->
-
----
-
 # War story: the missing 11 chapters
 
 <div class="kicker -mt-2 mb-4">Last Tuesday 😱</div>
@@ -798,6 +734,7 @@ Every Monday 22:00 WIB. New chapter, new run. The pipeline is never done.
 
 
 <!--
+Context first: it runs every Monday 22:00 WIB; new chapter → scrape → validate → DB release → sync Supabase → rebuild site. Never "done".
 Tell it like a detective story, one click per clue. Pause on the last one: it still said success.
 -->
 
@@ -864,26 +801,6 @@ Characters, devil fruits, affiliations, arcs, chapters, analytics, games.
 
 ---
 
-<div class="kicker">🧠 How complex is the story?</div>
-
-# Cast keeps growing
-
-<div class="browser h-[370px]">
-  <iframe src="https://onepieceofdata.com/embed/insights/cast-complexity" class="w-full border-0" />
-</div>
-
----
-
-<div class="kicker">📏 Are arcs getting longer?</div>
-
-# Arcs are getting longer
-
-<div class="browser h-[370px]">
-  <iframe src="https://onepieceofdata.com/embed/insights/saga-pacing" class="w-full border-0" />
-</div>
-
----
-
 <div class="kicker">🔁 Who keeps coming back?</div>
 
 # One-arc wonders
@@ -896,10 +813,10 @@ Characters, devil fruits, affiliations, arcs, chapters, analytics, games.
 
 <div class="kicker">💰 How are bounties spread?</div>
 
-# Bounties are not linear
+# Bounty as power level
 
 <div class="browser h-[370px]">
-  <iframe src="https://onepieceofdata.com/embed/insights/bounty-jumps" class="w-full border-0" />
+  <iframe src="https://onepieceofdata.com/embed/insights/bounty-distribution" class="w-full border-0" />
 </div>
 
 ---
@@ -916,7 +833,7 @@ Characters, devil fruits, affiliations, arcs, chapters, analytics, games.
 
 <div class="kicker">😭 The last fan question</div>
 
-# When will One Piece end?
+# When will we find the One Piece?
 
 <div class="grid grid-cols-2 gap-3 text-sm -mt-2">
   <div class="card !p-3">
@@ -966,6 +883,7 @@ Characters, devil fruits, affiliations, arcs, chapters, analytics, games.
 </div>
 
 <!--
+Finding the One Piece = the story is (almost) over, so this is "when does it end", said nicely.
 Recomputed on the db-chapter-1200 snapshot (Nov 30, 2026); the Instagram carousel used data through ch. 1190.
 Signal 1: chapters/year over the last 26, 52, 104, 156, 260 chapters.
 Signal 2: mean arc length, arcs grouped by start chapter into four equal slices of 1–1200.
@@ -1009,40 +927,54 @@ Full version: the onepieceofdata Instagram carousel.
 
 ---
 
-# Games: Poneglyph
+# Games
 
-<div class="grid grid-cols-[3fr_1fr] gap-6 items-center">
-<div class="browser h-[400px]">
-  <div class="browser-bar"><i /><i /><i /><span>onepieceofdata.com/games/poneglyph</span></div>
-  <iframe src="https://onepieceofdata.com/games/poneglyph" class="w-full border-0" />
+<div class="grid grid-cols-[auto_1fr_9rem] gap-5 items-center">
+<div class="relative">
+  <img :src="$img('images/poneglyph.png')" class="h-[390px] rounded-xl shadow-xl border-4 border-white" />
+  <div class="absolute -top-3 -left-3 bg-[var(--red)] text-white text-xs font-bold rounded-full px-3 py-1 shadow">🧩 Poneglyph · daily</div>
 </div>
-<div class="text-base">
-
-- A daily crossword of character names
-- Letters scrambled: swap tiles to restore it
-- Limited swaps
-- Word pool from the character table
-
+<div>
+  <div class="text-sm opacity-70 pb-2">Swap the scrambled tiles back into character names. And 6 more:</div>
+  <div class="grid grid-cols-2 gap-2 text-sm">
+    <div class="card !p-2"><strong>Mystery Character</strong><div class="text-xs opacity-70">daily, 8 guesses, compare stats</div></div>
+    <div class="card !p-2"><strong>Chop-Chop Hangman</strong><div class="text-xs opacity-70">daily name, letter by letter</div></div>
+    <div class="card !p-2"><strong>Guess the Character</strong><div class="text-xs opacity-70">portrait quiz, timed</div></div>
+    <div class="card !p-2"><strong>Who Am I?</strong><div class="text-xs opacity-70">progressive hints</div></div>
+    <div class="card !p-2"><strong>One-Chapter Wonders</strong><div class="text-xs opacity-70">where did they show up?</div></div>
+    <div class="card !p-2"><strong>Name Them All</strong><div class="text-xs opacity-70">every character in an arc</div></div>
+  </div>
+</div>
+<div class="text-center">
+  <img :src="$img('images/qr-games.png')" class="w-36 mx-auto rounded-lg shadow" />
+  <div class="pt-2 text-xs font-semibold">onepieceofdata.com/games</div>
+  <div class="pt-4 text-lg font-bold text-[var(--red)] -rotate-3">It's actually more fun than it looks 😄</div>
 </div>
 </div>
-
 
 <!--
-"And since we have the data… games." Daily puzzle from the character table.
+"And since we have the data… games." Every game reads the character and chapter tables. Poneglyph, Mystery Character and Chop-Chop are daily.
+Screenshot: today's Poneglyph (East Blue). Invite people to scan and try it during the break.
 -->
 
 ---
 
 # Content: reels & carousels
 
+<div class="grid grid-cols-[3fr_1fr] gap-6 items-center">
 <div class="browser h-[400px]">
   <div class="browser-bar"><i /><i /><i /><span>viz.onepieceofdata.com</span></div>
   <iframe src="https://viz.onepieceofdata.com/" class="w-full border-0" />
 </div>
-
+<div class="text-center">
+  <img :src="$img('images/qr-instagram.png')" class="w-40 mx-auto rounded-lg shadow" />
+  <div class="pt-2 text-lg font-bold">@onepieceofdata</div>
+  <div class="text-sm opacity-70">on Instagram</div>
+</div>
+</div>
 
 <!--
-The same dataset feeds Instagram reels and carousels. Every number from the DB.
+The same dataset feeds Instagram reels and carousels; every number comes from the DB. The ending analysis came from a carousel.
 -->
 
 ---
@@ -1068,9 +1000,11 @@ layout: center
 class: end-slide text-center
 ---
 
-# Python is fun, indeed
+# Still looking for the One Piece
 
-<div class="flex items-center justify-center gap-8 pt-4">
+<div class="text-2xl opacity-90">Haven't found it yet, but I'm having a lot of fun on the way. 🏴‍☠️</div>
+
+<div class="flex items-center justify-center gap-8 pt-6">
   <img :src="$img('images/qr-onepieceofdata.png')" class="w-36 h-36 rounded-lg bg-white p-2" />
   <div class="text-left">
     <div class="text-2xl">onepieceofdata.com</div>
@@ -1079,6 +1013,6 @@ class: end-slide text-center
 </div>
 
 <!--
-Callback to the 2023 talk. Scan the QR. Then Q&A: "Why not scrape with AI?", hosting cost, is the data open, can I contribute.
+Close on the One Piece: still looking, having fun. Scan the QR. Then Q&A: "Why not scrape with AI?", hosting cost, is the data open, can I contribute.
 -->
 
