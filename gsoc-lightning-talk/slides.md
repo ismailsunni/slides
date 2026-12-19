@@ -36,6 +36,7 @@ style: |
     animation: pulse 1.2s ease-in-out infinite;
   }
   .burst.corner { top: 12px; right: 24px; width: 160px; height: 160px; font-size: 20px; padding: 20px; }
+  .burst.onphoto { left: 30px; right: auto; top: 30px; }
   .burst.yellow { background: #ffd600; color: #2a0845; }
   @keyframes pulse { 0%,100% { transform: rotate(12deg) scale(1); } 50% { transform: rotate(12deg) scale(1.08); } }
   .stats { display: flex; justify-content: space-around; text-align: center; margin-top: 30px; }
@@ -203,9 +204,9 @@ style: |
 
 ---
 
-![bg left:55%](images/upline-cruise.jpg)
+![bg left:50%](images/upline-cruise.jpg)
 
-<div class="burst corner">REWARD<br>KAPAL<br>PESIAR!*</div>
+<div class="burst corner onphoto">REWARD<br>KAPAL<br>PESIAR!*</div>
 
 # Bonus #6?! 🛳️
 
