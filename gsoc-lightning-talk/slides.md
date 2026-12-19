@@ -70,6 +70,8 @@ style: |
 # Apakah Anda…
 
 - 😩 Bosan bikin tugas yang **cuma dibaca dosen**?
+- 📄 Sudah **apply kerja ke sana-sini**, tapi belum dapat juga?
+- 📦 Baru saja **kena layoff**?
 - 💸 Ingin **penghasilan dolar** tanpa keluar rumah?
 - 🧑‍💻 Ingin kode Anda **dipakai ribuan orang**?
 - 🌍 Ingin punya **relasi internasional**?
@@ -198,6 +200,24 @@ style: |
 > Open source = tempat belajar paling jujur: semua kode di-review di depan umum.
 
 <!-- ~30 detik. WHY — bagian terpenting. Uang hanya bonus; ini nilai sebenarnya. -->
+
+---
+
+![bg left:55%](images/upline-cruise.jpg)
+
+<div class="burst corner">REWARD<br>KAPAL<br>PESIAR!*</div>
+
+# Bonus #6?! 🛳️
+
+## Prestasi upline Anda
+
+Tergabung sejak **GSoC 2019**… dan lihat sekarang! 😎
+
+### Anda juga bisa seperti ini!**
+
+<p class="small">*Foto hanya ilustrasi. GSoC tidak memberi hadiah kapal pesiar.<br>**Kapalnya juga bukan punya upline. Cuma numpang foto. 😅</p>
+
+<!-- ~10 detik. Murni lucu-lucuan. Pose bangga ala leader MLM. -->
 
 ---
 
