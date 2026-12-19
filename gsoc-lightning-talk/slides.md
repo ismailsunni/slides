@@ -126,9 +126,8 @@ style: |
 | 🥇 Large | ~350 jam · 12 minggu | **$3.000** | *Rp55,3 juta* | **~20×** |
 
 - Dibayar 2 tahap: **45%** evaluasi tengah, **55%** evaluasi akhir · durasi bisa diperpanjang s.d. 22 minggu
-- Tarif Indonesia · kurs Rp18.448/USD (BI, 18 Des 2026) · UMP DIY 2027 = Rp2.725.000/bulan
 
-<span class="small">Sumber: [GSoC Contributor Stipends](https://developers.google.com/open-source/gsoc/help/student-stipends) · [FAQ](https://developers.google.com/open-source/gsoc/faq) · [UMP DIY 2027 (detik.com)](https://www.detik.com/jogja/bisnis/d-8763157/tok-ump-diy-2027-naik-jadi-rp-2-7-juta)</span>
+<span class="small">Kurs Rp18.448/USD (BI, 18 Des 2026) · UMP DIY 2027 Rp2.725.000/bulan · Sumber: [GSoC Contributor Stipends](https://developers.google.com/open-source/gsoc/help/student-stipends) · [FAQ](https://developers.google.com/open-source/gsoc/faq) · [UMP DIY 2027 (detik.com)](https://www.detik.com/jogja/bisnis/d-8763157/tok-ump-diy-2027-naik-jadi-rp-2-7-juta)</span>
 
 <!-- ~20 detik. "Bayangkan, Bapak-Ibu sekalian…" -->
 
@@ -232,6 +231,8 @@ style: |
 <!-- ~10 detik. -->
 
 ---
+
+<div class="burst corner yellow">Upline Anda<br>ikut GSoC<br>2019!</div>
 
 # Hubungi upline Anda! 📞
 
