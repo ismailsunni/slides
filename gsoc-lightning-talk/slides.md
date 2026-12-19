@@ -36,7 +36,6 @@ style: |
     animation: pulse 1.2s ease-in-out infinite;
   }
   .burst.corner { top: 12px; right: 24px; width: 160px; height: 160px; font-size: 20px; padding: 20px; }
-  .burst.onphoto { left: 30px; right: auto; top: 30px; }
   .burst.yellow { background: #ffd600; color: #2a0845; }
   @keyframes pulse { 0%,100% { transform: rotate(12deg) scale(1); } 50% { transform: rotate(12deg) scale(1.08); } }
   .stats { display: flex; justify-content: space-around; text-align: center; margin-top: 30px; }
@@ -124,11 +123,11 @@ style: |
 
 | Paket | Durasi | Stipend | ≈ IDR | × UMP DIY 2027 |
 |---|---|---|---|---|
-| 🥉 Small | ~90 jam · 8 minggu | **$750** | Rp13,8 juta | **~5×** |
-| 🥈 Medium | ~175 jam · 12 minggu | **$1.500** | Rp27,7 juta | **~10×** |
-| 🥇 Large | ~350 jam · 12 minggu | **$3.000** | *Rp55,3 juta* | **~20×** |
+| 🥉 Small | ~90 jam · 8 pekan | **$750** | Rp13,8 juta | **~5×** |
+| 🥈 Medium | ~175 jam · 12 pekan | **$1.500** | Rp27,7 juta | **~10×** |
+| 🥇 Large | ~350 jam · 12 pekan | **$3.000** | *Rp55,3 juta* | **~20×** |
 
-- Dibayar 2 tahap: **45%** evaluasi tengah, **55%** evaluasi akhir · durasi bisa diperpanjang s.d. 22 minggu
+- Dibayar dalam **2 tahap**, durasi hingga **22 pekan**
 
 <span class="small">Kurs Rp18.448/USD (BI, 18 Des 2026) · UMP DIY 2027 Rp2.725.000/bulan · Sumber: [GSoC Contributor Stipends](https://developers.google.com/open-source/gsoc/help/student-stipends) · [FAQ](https://developers.google.com/open-source/gsoc/faq) · [UMP DIY 2027 (detik.com)](https://www.detik.com/jogja/bisnis/d-8763157/tok-ump-diy-2027-naik-jadi-rp-2-7-juta)</span>
 
@@ -176,7 +175,7 @@ style: |
 - ✅ Usia **18+**
 - ✅ **Pemula** di open source — *tidak harus mahasiswa!*
 - ✅ Kerja **remote** — dari rumah, dari kos, dari mana saja
-- ✅ Waktu fleksibel: **8–22 minggu**
+- ✅ Waktu fleksibel: **8–22 pekan**
 
 ### ⏰ Jadwal 2027 (perkiraan, berdasarkan 2026)
 
@@ -184,7 +183,7 @@ style: |
 
 <span class="small">Sumber: [Google Open Source Blog, Februari 2026](https://opensource.googleblog.com/2026/02/introducing-the-185-organizations-for-gsoc-2026.html)</span>
 
-<!-- ~20 detik. Who / Where / When. Tekankan: pendaftaran cuma ±2 minggu! -->
+<!-- ~20 detik. Who / Where / When. Tekankan: pendaftaran cuma ±2 pekan! -->
 
 ---
 
@@ -204,9 +203,7 @@ style: |
 
 ---
 
-![bg left:50%](images/upline-cruise.jpg)
-
-<div class="burst corner onphoto">REWARD<br>KAPAL<br>PESIAR!*</div>
+![bg left:50%](images/upline-cruise-reward.jpg)
 
 # Bonus #6?! 🛳️
 
@@ -228,7 +225,7 @@ Tergabung sejak **GSoC 2019**… dan lihat sekarang! 😎
 2. **Kenalan dengan komunitas** — join chat / mailing list, perkenalkan diri
 3. **Kontribusi kecil dulu** — cari issue `good first issue`, kirim PR
 4. **Diskusi ide proyek** dengan calon mentor, minta feedback draf proposal
-5. **Tulis proposal** — masalah, solusi, timeline mingguan yang realistis
+5. **Tulis proposal** — masalah, solusi, timeline per pekan yang realistis
 6. **Submit** sebelum deadline (biasanya akhir Maret)
 
 ## 🔥 Mulai *1–2 bulan sebelum* pendaftaran dibuka!
@@ -245,7 +242,7 @@ Tergabung sejak **GSoC 2019**… dan lihat sekarang! 😎
 
 1. Buka [summerofcode.withgoogle.com](https://summerofcode.withgoogle.com)
 2. Baca [Contributor Guide](https://google.github.io/gsocguides/student/) & [FAQ](https://developers.google.com/open-source/gsoc/faq)
-3. Pilih 1–2 organisasi, **kirim PR pertama minggu ini!**
+3. Pilih 1–2 organisasi, **kirim PR pertama pekan ini!**
 
 ## Kesuksesan dimulai dari *satu pull request* 💪
 
